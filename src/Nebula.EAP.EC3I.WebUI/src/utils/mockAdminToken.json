@@ -1,0 +1,1424 @@
+{
+  "token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJJZCI6IjNhMDk2Zjc3LTQ1MjQtNDI3Yy1hNWFiLTVkM2I0ZTkyMDQ2YyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWVpZGVudGlmaWVyIjoiengiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiengiLCJOYW1lRW4iOiIiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOlsiU1RSSVBISVNUfDEiLCJIT01FfDEiLCJCT1JEX0NFTlRFUnwxIiwiRVFQSU5GT3wxIiwiRVFQUEFSQU18MSIsIkVRUFNUQVRJT05JTkZPfDEiLCJSRUNJUEVfSElTVHwzIiwiUkVQT1JUfDAiLCJSRVBPUlR8MiIsIlJFUE9SVHwzIiwiRVFQVFlQRXwxIiwiRVBUR0xSQkJZSE9VUlJFUE9SVHwxIiwiRURJVE9SSUdJTk1BUHwxIiwiUkVDSVBFUkVQT1JUfDEiLCJFUFRFUVBBTEFSTVJFUE9SVHwxIiwiRVFQT0VFQ0hBUlR8MSIsIkVQVExPQ0tTVEFUVVN8MSIsIkdSRUVOUkFURXwxIiwiT1VUUFVUUkVQT1JUfDEiLCJBTEFSTVNDQUxFfDEiLCJBTEFSTVJFUE9SVHwxIiwiUEFSQU1TQ0FMRUZDfDEiLCJNRVJHRU9SSUdJTkZJTEV8MSIsIk1FUkdFU1RSSVBGSUxFfDEiLCJTVFJJUFNVTU1BUll8MSIsIlRSQUNFTElTVHwxIiwiU1RSSVBNQVBERUxFVEV8MSIsIlNUUklQRURJVEJZTE9UfDEiLCJTVFJJUFVQTE9BREZBSUx8MSIsIlNUUklQTE9UTUVSR0V8MSIsIlNUUklQRElFSUR8MSIsIkdFTkVSQVRFU0VUVVBNQVB8MSIsIlNUUklQRElFVFJBQ0V8MSIsIlNUUklQT1JJR0lOQUx8MSIsIldBRkVSTUFQfDAiLCJXQUZFUk1BUHwxIiwiV0FGRVJNQVB8MyIsIldBRkVSTUFQVklFV3wxIiwiUkVDSVBFX0FQUFJPVkV8MSIsIldNTUxPVExJTktXSVRIV0FGRVJ8MSIsIldNTVdBRkVSTUFQSElTVE9SWXwxIiwiQ09MT1JTRVR8MSIsIldBRkVSTUFQU0VBUkNIfDEiLCJSRUNJUEVfVkVSX0RPV05MT0FEfDEiLCJQQVJBTV9DSEVDS0hJU1R8MSIsIlJFQ0lQRV9ET1dOTE9BRF9ISVNUfDEiLCJDSEFNQkVSfDEiLCJDSEFNQkVSX1JFQ0lQRXwxIiwiV0FSTVVQX1JVTEVfTUdNVHwxIiwiVVNFUkdST1VQTUdNVHwxIiwiU1dJVENIfDEiLCJQUENfTUdNVHwwIiwiUFBDX01HTVR8MiIsIkVQVEFMQVJNUkVQT1JUfDEiLCJPRUVSRVBPUlR8MSIsIlJFQ0lQRVBBUkFDSEVDS1JFUE9SVHwxIiwiQ0hFQUtGQUlMUkVQT1JUfDEiLCJCT1JEX0NFTlRFUl9FTkd8MSIsIkVRUFVQR1JBREVMSVNUfDEiLCJFUVBNT0RFTHwxIiwiQUxBUk1QUk9QU3wxIiwiRVFQU1RBVEVISVNUfDEiLCJFUVBfUEFSQU1fTUdNVHwxIiwiRkFDSUR8MSIsIlBBUkFNU0NBTEV8MSIsIldBRkVSTUFQRURJVHwxIiwiU1RSSVBNQVBFRElUfDEiLCJXQUZFUk1BUFJPVEFURXwxIiwiV0FGRVJNQVBNRVJHRXwxIiwiU1RSSVBNQVBHRU5FUkFURXwxIiwiV01NRVdJVklFV3wxIiwiU01URElFVFJBQ0V8MSIsIlNUUklQfDIiLCJTVFJJUHw0IiwiUkVDSVBFX09QRVJBVEV8MCIsIlJFQ0lQRV9PUEVSQVRFfDEiLCJSRUNJUEVfT1BFUkFURXwyIiwiUkVDSVBFX0RPV05MT0FEfDEiLCJBQk5PUk1BTF9SRUNPUkR8MSIsIlJFQ0lQRV9VUExPQURfSElTVHwxIiwiUkVDSVBFX1VQTE9BRHwxIiwiUkVDSVBFX01HTVRfSElTVHwxIiwiUkVDSVBFX01HTVR8MyIsIlJFQ0lQRV9BUFBST1ZFX1BSRXwxIiwiQUxBUk1fQ09ORklHfDEiLCJMT0NLX1JFTEVBU0V8MSIsIkxPQ0t8MCIsIkxPQ0t8MiIsIldBUk1VUF9SVUxFX1NFVFRJTkd8MSIsIkZUUENPTkZJR3wxIiwiQVBQUk9WRVJNQU5BR0VSfDEiLCJFTlVNUEFSQUNPTkZJR3wxIiwiV0JfUkVDSVBFX1VQTE9BRHwxIiwiRVFQRlRQQ09ORklHfDEiLCJMT0d8MSIsIkkxOE58MSIsIlNZU19NR01UfDAiLCJTWVNfTUdNVHwxIiwiU1lTX01HTVR8MyIsIldCX1NXSVRDSHwxIiwiUkVDSVBFX01PRElGSUVEX0hJU1R8MSIsIk9WRU5QQVJBTXwxIiwiQm9hcmR8MCIsIkJvYXJkfDIiLCJFUVBNQU5BR0VNRU5UfDEiLCJFUVBNQU5BR0VNRU5UfDQiLCJDT05UUk9MTE9UfDEiLCJQQVJBTUdST1VQfDEiLCJCT0FSRF9GQUJ8MSIsIlJFQ0lQRV9TRVRUSU5HX0hJU1R8MSIsIlJFQ0lQRV9WSUVXfDEiLCJBVUxPR0lOfDEiLCJMT0NLX0hJU1R8MSIsIlVTRVJFUVBDT05GSUd8MSJdLCJleHAiOjE2NzcwMDAzMDIsImlzcyI6Ind1eGl4aW54aWFuZy5jb20iLCJhdWQiOiJ3dXhpeGlueGlhbmcuY29tIn0.drVah4eMsKMSS3AULGxucsf32PyGAgzvZifTjbdF1veeE5xijU7VcDUZi15Z1uukh9ga_l_mYxbiUVW1Zh50e_Q0OoEm6d5L1tj5dFmTCtTLGyyB-s0wbf5EnuczkvIXR1cMC27o7viQmonCKxBY4QMbpZMl0o6DAvzC4CsOdc0PI2g3XgxpegpLSX1hBbcTfGwGi_1hq0n9uPY0bj08EXqQHw80BMQQzp7imo1XvjfTz-5Hy4ZQHStooWPMtkt8Mlw398CoDL4MUc3sdWjATdCA_LA3_IqF3KQymKjXUTMEFGdNaWIC1HAfM7HNBAzUSZXu0K3NDvikjUx33PipFg",
+  "expires": 36000,
+  "refreshToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE2NzcwMDAzMDIsImlzcyI6Ind1eGl4aW54aWFuZy5jb20iLCJhdWQiOiJ3dXhpeGlueGlhbmcuY29tIn0.C0cFy2Zhl1EgBsB6JXZF-sezwrjoQyDcz3AoBfVv1bbaKnVf-jkkIXDTuxBICahqA1cwkyAJ8CYtX5vTAd9PIQkpqctyy71WzedjwZMkFk5O8Ps3w2JTGhKgp-HD23HJrMw5FpQi73TE0mNQD3uvLzvF9HM96g4zud6AoiKs8fry16AG-c0osGlM58NpnRgKxBC77DNb2TCOvlACAuS-MZSY3eVjF5cYGJ9sKtJAvH4cxDDhFx9QHwiuFV_MUajv5MEu7rYrUX4VI-5EkjpBkzbAAfuqSxXZS0DlKIkFAjIxJufjNOZqDE8qcPonlHyxTZratc1UKH828VwNdpZ7QA",
+  "refreshExpires": 72000,
+  "menus": [
+    {
+      "menu_id": "167b0770-866a-444b-96cf-3335dc9388e1",
+      "url": "eqpListenView",
+      "view_url": "eqp/eqpListenView",
+      "icon": "el-icon-s-home",
+      "name": "首页",
+      "index": 1,
+      "i18n_key": "mu_home",
+      "subs": []
+    },
+    {
+      "menu_id": "3a097ea2-5734-928a-18ff-adf559516b12",
+      "icon": "fa fa-line-chart",
+      "name": "报表管理",
+      "index": 2,
+      "i18n_key": "mu_report_manager",
+      "subs": [
+        {
+          "menu_id": "3a097ea2-d994-4e56-5560-f142f9a003d5",
+          "url": "home",
+          "view_url": "home",
+          "icon": "fa fa-area-chart",
+          "name": "Recipe报表",
+          "index": 131,
+          "i18n_key": "mu_recipe_report"
+        },
+        {
+          "menu_id": "3a097ea4-7327-4c96-a5ae-e430e7c58c33",
+          "url": "EptAlarmReport",
+          "view_url": "ept/EptAlarmReport",
+          "icon": "fa fa-braille",
+          "name": "Top10报警记录",
+          "index": 132,
+          "i18n_key": "mu_eptalarmreport"
+        },
+        {
+          "menu_id": "3a097ea5-8052-800a-ad14-86935d4dbebc",
+          "url": "EptEqpAlarmReport",
+          "view_url": "ept/EptEqpAlarmReport",
+          "icon": "fa fa-bars",
+          "name": "设备报警记录",
+          "index": 133,
+          "i18n_key": "mu_epteqpalarmreport"
+        },
+        {
+          "menu_id": "3a097ea6-a880-6e34-5bc9-c847a85319d9",
+          "url": "EptEqpOeeReport",
+          "view_url": "ept/EptEqpOeeReport",
+          "icon": "fa fa-line-chart",
+          "name": " OEE报表",
+          "index": 134,
+          "i18n_key": "mu_epteqpoeereport"
+        },
+        {
+          "menu_id": "3a097ea7-dbff-7430-81d7-1a5b07122470",
+          "url": "EptEqpOeeChart",
+          "view_url": "ept/EptEqpOeeChart",
+          "icon": "fa fa-align-justify",
+          "name": "设备OEE查询",
+          "index": 136,
+          "i18n_key": "mu_epteqpoeechart"
+        },
+        {
+          "menu_id": "3a097ead-c29b-ed1c-0a0b-15efa771a541",
+          "url": "EptRecipeParaCheckReport",
+          "view_url": "ept/EptRecipeParaCheckReport",
+          "icon": "fa fa-bar-chart",
+          "name": "程序参数对比",
+          "index": 161,
+          "i18n_key": "mu_eptrecipeparacheckreport"
+        },
+        {
+          "menu_id": "3a097ea9-3051-4198-84cd-3dcbb6149f0a",
+          "url": "EptGLRByHourReport",
+          "view_url": "ept/EptGLRByHourReport",
+          "icon": "fa fa-line-chart",
+          "name": "时序图",
+          "index": 162,
+          "i18n_key": "mu_eptglrbyhourreport"
+        },
+        {
+          "menu_id": "3a097eaf-7b82-f15e-dd96-ce4218537fab",
+          "url": "EptCheckFailReport",
+          "view_url": "ept/EptCheckFailReport",
+          "icon": "el-icon-s-marketing",
+          "name": "异常卡控报表",
+          "index": 168,
+          "i18n_key": "mu_eptcheckfailreport"
+        },
+        {
+          "menu_id": "3a097eb1-26e9-c0ed-e217-e1518ee4f74a",
+          "url": "EptLockStatus",
+          "view_url": "ept/EptLockStatus",
+          "icon": "fa fa-key",
+          "name": "设备锁机状态",
+          "index": 169,
+          "i18n_key": "mu_eptlockstatus"
+        },
+        {
+          "menu_id": "3a097eb2-5ae5-2b3b-5e56-9d0e4ed72538",
+          "url": "EptGreenRate",
+          "view_url": "ept/EptGreenRate",
+          "icon": "fa fa-align-justify",
+          "name": "绿灯率记录",
+          "index": 170,
+          "i18n_key": "mu_eptgreenrate"
+        },
+        {
+          "menu_id": "3a097eb3-2a21-3c81-11a2-eee9f8c8f569",
+          "url": "EptOutPutReport",
+          "view_url": "ept/EptOutPutReport",
+          "icon": "fa fa-area-chart",
+          "name": "产出报表分析",
+          "index": 171,
+          "i18n_key": "mu_eptoutputreport"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097ea8-bab0-e9b0-01b3-1788e935e0e4",
+      "icon": "fa fa-area-chart",
+      "name": "看板",
+      "index": 3,
+      "i18n_key": "mu_board",
+      "subs": [
+        {
+          "menu_id": "3a097eae-6a16-f9d0-56e2-541f3cfadfec",
+          "url": "commandCenter",
+          "view_url": "board/commandCenter",
+          "icon": "fa fa-area-chart",
+          "name": "看板",
+          "index": 165,
+          "i18n_key": "mu_board"
+        },
+        {
+          "menu_id": "3a097eae-8dd1-e8e4-efb8-67138ef67507",
+          "url": "commandCenter_Eng",
+          "view_url": "board/commandCenter_Eng",
+          "icon": "fa fa-area-chart",
+          "name": "Board",
+          "index": 166,
+          "i18n_key": "Board"
+        },
+        {
+          "menu_id": "3a097eae-cb2e-ee0e-63f6-661779056c38",
+          "url": "FabEqp",
+          "view_url": "board/FabEqp",
+          "icon": "fa fa-area-chart",
+          "name": "FAB主页面",
+          "index": 167,
+          "i18n_key": "mu_eapUI"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097e87-257c-e451-1fee-bf8b01eb2e85",
+      "icon": "fa fa-align-justify",
+      "name": "设备管理",
+      "index": 4,
+      "i18n_key": "mu_eqpmanagement",
+      "subs": [
+        {
+          "menu_id": "3a097e8a-5907-61e8-517b-cee508f8e3fb",
+          "url": "eqpUpGradeList",
+          "view_url": "eqp/eqpUpGradeList",
+          "icon": "fa fa-align-justify",
+          "name": "设备版本管理",
+          "index": 112,
+          "i18n_key": "eqp_upgrade_list"
+        },
+        {
+          "menu_id": "3a097e94-5378-8910-9a17-0143bf81de6c",
+          "url": "eqpInfo",
+          "view_url": "eqp/eqpInfo",
+          "icon": "fa fa-align-justify",
+          "name": "设备列表",
+          "index": 113,
+          "i18n_key": "mu_eqpinfo"
+        },
+        {
+          "menu_id": "3a097e94-75e5-b223-0733-68e8d4ce387c",
+          "url": "eqpModel",
+          "view_url": "eqp/eqpModel",
+          "icon": "fa fa-align-justify",
+          "name": "设备型号管理",
+          "index": 114,
+          "i18n_key": "mu_eqpmodel"
+        },
+        {
+          "menu_id": "3a097e94-956e-2313-211b-2fd64bd1dcb3",
+          "url": "eqpParam",
+          "view_url": "eqp/eqpParam",
+          "icon": "fa fa-align-justify",
+          "name": "参数管理",
+          "index": 115,
+          "i18n_key": "mu_param_mgmt"
+        },
+        {
+          "menu_id": "3a097e94-bb44-c80f-f834-64bcc82d1197",
+          "url": "paramGroup",
+          "view_url": "eqp/paramGroup",
+          "icon": "fa fa-align-justify",
+          "name": "参数组管理",
+          "index": 116,
+          "i18n_key": "mu_paramgroup"
+        },
+        {
+          "menu_id": "3a097e95-1202-3c3a-adb5-5ae5a9d0245c",
+          "url": "alarmScale",
+          "view_url": "eqp/alarmScale",
+          "icon": "fa fa-align-justify",
+          "name": "警报规格管理",
+          "index": 117,
+          "i18n_key": "mu_alarmscale"
+        },
+        {
+          "menu_id": "3a097e95-56bd-bb3a-7912-75a11b32ef7d",
+          "url": "alarmProps",
+          "view_url": "eqp/alarmProps",
+          "icon": "fa fa-align-justify",
+          "name": "关键报警属性",
+          "index": 118,
+          "i18n_key": "mu_alarmprops"
+        },
+        {
+          "menu_id": "3a097e95-7b03-2b85-f62f-8b2d663db1e8",
+          "url": "ovenParam",
+          "view_url": "eqp/ovenParam",
+          "icon": "fa fa-align-justify",
+          "name": "烤箱参数管理",
+          "index": 119,
+          "i18n_key": "mu_ovenparam"
+        },
+        {
+          "menu_id": "3a097e95-9d2f-a6c5-aa0c-0acb4a92779f",
+          "url": "alarmReport",
+          "view_url": "eqp/alarmReport",
+          "icon": "fa fa-align-justify",
+          "name": "报警履历",
+          "index": 120,
+          "i18n_key": "mu_alarmreport"
+        },
+        {
+          "menu_id": "3a097e95-baeb-aecc-4141-fe2fb381addd",
+          "url": "eqpStateHist",
+          "view_url": "eqp/eqpStateReport",
+          "icon": "fa fa-align-justify",
+          "name": "状态履历",
+          "index": 121,
+          "i18n_key": "mu_eqpstatehist"
+        },
+        {
+          "menu_id": "3a097e95-e4b5-183e-fdd3-c483958650c5",
+          "url": "eqpParamManage",
+          "view_url": "eqp/eqpParamManage",
+          "icon": "fa fa-align-justify",
+          "name": "设备参数管理",
+          "index": 122,
+          "i18n_key": "mu_eqp_param_manage"
+        },
+        {
+          "menu_id": "3a097e96-0d1e-e4da-6d35-bc7b6882c4c9",
+          "url": "facid",
+          "view_url": "eqp/facid",
+          "icon": "fa fa-align-justify",
+          "name": "厂别管理",
+          "index": 123,
+          "i18n_key": "mu_facid"
+        },
+        {
+          "menu_id": "3a097e97-afaa-b87f-78f5-03d0ff16a411",
+          "url": "eqptype",
+          "view_url": "eqp/eqptype",
+          "icon": "fa fa-align-justify",
+          "name": "设备工站管理",
+          "index": 126,
+          "i18n_key": "mu_eqptype"
+        },
+        {
+          "menu_id": "3a097e97-d957-27ce-99e7-d01f69873e8e",
+          "url": "eqpStationInfo",
+          "view_url": "eqp/eqpStationInfo",
+          "icon": "fa fa-align-justify",
+          "name": "小工站管理",
+          "index": 127,
+          "i18n_key": "mu_eqpStationInfo"
+        },
+        {
+          "menu_id": "3a097e98-06a4-7120-289a-e2e13f2deba8",
+          "url": "paramScale",
+          "view_url": "eqp/paramScale",
+          "icon": "fa fa-align-justify",
+          "name": "参数规格管理",
+          "index": 128,
+          "i18n_key": "mu_paramscale"
+        },
+        {
+          "menu_id": "3a097e98-4156-efad-44b8-90db6408c416",
+          "url": "paramScaleFenCe",
+          "view_url": "eqp/paramScaleFenCe",
+          "icon": "fa fa-align-justify",
+          "name": "参数规格管理前道",
+          "index": 129,
+          "i18n_key": "mu_paramscale_hodao"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a0970c5-8ed3-3138-bc52-0287ab24b680",
+      "icon": "fa fa-bank",
+      "name": "Strip管理",
+      "index": 5,
+      "i18n_key": "mu_strip",
+      "subs": [
+        {
+          "menu_id": "3a0970cc-91fa-02b0-608b-99dfc50aed19",
+          "url": "stripControlLotModify",
+          "view_url": "stripMapManagement/stripControlLotModify",
+          "icon": "fa fa-bank",
+          "name": "ControlLot修改",
+          "index": 84,
+          "i18n_key": "tb_control_modify"
+        },
+        {
+          "menu_id": "3a0970cc-e61f-87d9-d2a6-962c3d9bbf0a",
+          "url": "StripMappingEditorOriginMap",
+          "view_url": "stripMapManagement/stripMappingEditorOriginMap",
+          "icon": "fa fa-bank",
+          "name": "stripMap来料修改",
+          "index": 84,
+          "i18n_key": "tb_StripMap_Origin_modification"
+        },
+        {
+          "menu_id": "3a0970c6-de1f-a79e-2c25-6e5b8b8f56f5",
+          "url": "stripMappingMergeOriginFile",
+          "view_url": "stripMapManagement/stripMappingMergeOriginFile",
+          "icon": "fa fa-align-justify",
+          "name": "StripMap来料更新",
+          "index": 85,
+          "i18n_key": "stripMapping_MergeOriginFile"
+        },
+        {
+          "menu_id": "3a0970ce-f4e1-62ca-1caf-36079a84d394",
+          "url": "stripMappingMergeStripFile",
+          "view_url": "stripMapManagement/stripMappingMergeStripFile",
+          "icon": "fa fa-bank",
+          "name": "stripMap来料绑定",
+          "index": 87,
+          "i18n_key": "tb_stripMap_origin_binding"
+        },
+        {
+          "menu_id": "3a0970cf-378b-b7d7-5312-d0d86259ddea",
+          "url": "stripMapEdit",
+          "view_url": "stripMapManagement/stripMapEdit",
+          "icon": "fa fa-file-text",
+          "name": "stripMap修改",
+          "index": 89,
+          "i18n_key": "mu_stripMapEdit"
+        },
+        {
+          "menu_id": "3a0970cf-7d98-7a1e-fa76-2b06f337c7ba",
+          "url": "StripGenerate",
+          "view_url": "stripMapManagement/stripMapGenerate",
+          "icon": "fa fa-align-justify",
+          "name": "stripMap生成",
+          "index": 90,
+          "i18n_key": "mu_stripgenerate"
+        },
+        {
+          "menu_id": "3a0970cf-b80c-def8-ec7f-43d57850a39b",
+          "url": "StripHist",
+          "view_url": "stripMapManagement/stripMapModifyRecords",
+          "icon": "fa fa-align-justify",
+          "name": "strip履历",
+          "index": 91,
+          "i18n_key": "mu_striphist"
+        },
+        {
+          "menu_id": "3a0970cf-e919-96f5-b98f-eb819ea5514a",
+          "url": "stripSummary",
+          "view_url": "stripMapManagement/stripMapSummary",
+          "icon": "fa fa-align-justify",
+          "name": "strip统计",
+          "index": 92,
+          "i18n_key": "mu_stripSummary"
+        },
+        {
+          "menu_id": "3a0970d0-2ff4-93d7-e081-1e704ea84c64",
+          "url": "TraceList",
+          "view_url": "stripMapManagement/stripMapTraceList",
+          "icon": "fa fa-align-justify",
+          "name": "stripMap追溯",
+          "index": 93,
+          "i18n_key": "mu_TraceList"
+        },
+        {
+          "menu_id": "3a0970d1-c3ea-a801-c444-a4a3d3120a05",
+          "url": "stripMapDelete",
+          "view_url": "stripMapManagement/stripMapDelete",
+          "icon": "fa fa-align-justify",
+          "name": "strip删除",
+          "index": 94,
+          "i18n_key": "mu_stripdelete"
+        },
+        {
+          "menu_id": "3a0970d2-24a9-5772-34f4-ed28adfae21d",
+          "url": "StripEditByLot",
+          "view_url": "stripMapManagement/stripMapEditByLot",
+          "icon": "fa fa-align-justify",
+          "name": "strip按批次修改",
+          "index": 95,
+          "i18n_key": "mu_stripeditbylot"
+        },
+        {
+          "menu_id": "3a0970d2-51a9-7edc-bc93-e23b4cc0546b",
+          "url": "StripUploadFail",
+          "view_url": "stripMapManagement/stripMapUploadFailHist",
+          "icon": "fa fa-align-justify",
+          "name": "strip上传失败记录",
+          "index": 97,
+          "i18n_key": "mu_stripuploadfail"
+        },
+        {
+          "menu_id": "3a0970d2-84b7-2891-81e8-779865feaeb8",
+          "url": "StripLotMerge",
+          "view_url": "stripMapManagement/stripMapLotMerget",
+          "icon": "fa fa-align-justify",
+          "name": "strip批次变更",
+          "index": 98,
+          "i18n_key": "mu_striplotmerge"
+        },
+        {
+          "menu_id": "3a0970d2-b946-5c9c-4daa-74ab0f34e933",
+          "url": "StripDieId",
+          "view_url": "stripMapManagement/stripMapDieIdSearch",
+          "icon": "fa fa-align-justify",
+          "name": "strip追溯码查询",
+          "index": 99,
+          "i18n_key": "mu_stripdieid"
+        },
+        {
+          "menu_id": "3a0970d3-0b41-9e5f-11b1-c1452cd2ab62",
+          "url": "stripMappingGenerateSetupMap",
+          "view_url": "stripMapManagement/stripMappingGenerateSetupMap",
+          "icon": "fa fa-bank",
+          "name": "stripMap调机板修改",
+          "index": 100,
+          "i18n_key": "tb_stripMappingGenerateSetupMap"
+        },
+        {
+          "menu_id": "3a0970d3-35ad-588b-7d84-fa974b99c8d1",
+          "url": "StripDieTrace",
+          "view_url": "stripMapManagement/stripMapDieTrace",
+          "icon": "fa fa-align-justify",
+          "name": "strip单颗追溯",
+          "index": 101,
+          "i18n_key": "mu_stripdietrace"
+        },
+        {
+          "menu_id": "3a0970d3-6f0b-c3ba-28c4-3ccc6b899894",
+          "url": "StripOriginal",
+          "view_url": "stripMapManagement/stripMapOriginal",
+          "icon": "fa fa-align-justify",
+          "name": "strip来料查询",
+          "index": 103,
+          "i18n_key": "mu_striporiginal"
+        },
+        {
+          "menu_id": "3a0970d4-032c-ae7b-7338-ca4db1669362",
+          "url": "smtDieTrace",
+          "view_url": "stripMapManagement/stripXMLDieTrace",
+          "icon": "fa fa-align-justify",
+          "name": "smtDie元件追溯",
+          "index": 105,
+          "i18n_key": "mu_smtDieTrace"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a0970c5-e963-43b1-2ee0-c7b8fc2fb96c",
+      "icon": "fa fa-bank",
+      "name": "Wafer管理",
+      "index": 6,
+      "i18n_key": "mu_wafer",
+      "subs": [
+        {
+          "menu_id": "3a0970c6-76c2-cf14-b626-a48351b8b664",
+          "url": "waferMapView",
+          "view_url": "waferMapManagement/WMMWaferMapView",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap预览",
+          "index": 83,
+          "i18n_key": "mu_wafer_map_view"
+        },
+        {
+          "menu_id": "3a0970cf-31d4-6afc-fedc-19ad411eaa1a",
+          "url": "WMMLotLinkWithWafer",
+          "view_url": "waferMapManagement/WMMLotLinkWithWafer",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap清单查询",
+          "index": 88,
+          "i18n_key": "mu_lotLinkWithWafer"
+        },
+        {
+          "menu_id": "3a0970d2-4d45-742f-af65-7360d095af49",
+          "url": "WMMWaferMapHistory",
+          "view_url": "waferMapManagement/WMMWaferMapHistory",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap历史记录",
+          "index": 96,
+          "i18n_key": "mu_waferHis"
+        },
+        {
+          "menu_id": "3a0970d3-442f-63ea-a9d8-7376f92b4c36",
+          "url": "ColorSet",
+          "view_url": "waferMapManagement/ColorSet",
+          "icon": "fa fa-align-justify",
+          "name": "颜色定义",
+          "index": 102,
+          "i18n_key": "color_wafer"
+        },
+        {
+          "menu_id": "3a0970d3-e5a3-2a68-0556-7171cef86998",
+          "url": "WaferMapSearch",
+          "view_url": "waferMapManagement/WaferMapSearch",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap查询",
+          "index": 104,
+          "i18n_key": "Search_wafer"
+        },
+        {
+          "menu_id": "3a0970d6-06d2-7256-2b13-690e9f964855",
+          "url": "WaferMapEdit",
+          "view_url": "waferMapManagement/WaferMapEdit",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap编辑",
+          "index": 106,
+          "i18n_key": "edit_wafer"
+        },
+        {
+          "menu_id": "3a0970d6-eccf-d270-e249-b475993fa0d2",
+          "url": "WaferMapRotate",
+          "view_url": "waferMapManagement/WaferMapRotate",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap旋转",
+          "index": 107,
+          "i18n_key": "rotate_wafer"
+        },
+        {
+          "menu_id": "3a0970d7-c3c7-770f-1f60-0fa6d39fbcc1",
+          "url": "waferMapMerge",
+          "view_url": "waferMapManagement/waferMapMerge",
+          "icon": "fa fa-align-justify",
+          "name": "WaferMap合并",
+          "index": 108,
+          "i18n_key": "merge_wafer"
+        },
+        {
+          "menu_id": "3a0970d9-620c-8dd7-43a4-a2eb864754dc",
+          "url": "WMMEwiView",
+          "view_url": "waferMapManagement/WMMEwiView",
+          "icon": "fa fa-align-justify",
+          "name": "E-MAP WI",
+          "index": 109,
+          "i18n_key": "WMMEwiView_Menu"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097ea7-ab51-a9d7-657f-5961a7a57051",
+      "icon": "fa fa-bank",
+      "name": "配方操作",
+      "index": 7,
+      "i18n_key": "mu_rms",
+      "subs": [
+        {
+          "menu_id": "3a097ea9-f258-e351-72ea-3f3fbaac3648",
+          "url": "recipeDownload",
+          "view_url": "recipeManagement/recipeDownload",
+          "icon": "fa fa-bank",
+          "name": "配方下载",
+          "index": 143,
+          "i18n_key": "mu_recipedownload"
+        },
+        {
+          "menu_id": "3a097eaa-18c6-2f97-cfd9-c2a554ff76da",
+          "url": "recipeDownloadByVer",
+          "view_url": "recipeManagement/recipeDownloadByVer",
+          "icon": "fa fa-bank",
+          "name": "配方版本下载",
+          "index": 144,
+          "i18n_key": "mu_recipedownloadbyver"
+        },
+        {
+          "menu_id": "3a097eaa-54ad-a673-6bd4-4af705d5b597",
+          "url": "recipeUpload",
+          "view_url": "recipeManagement/recipeUpload",
+          "icon": "fa fa-bank",
+          "name": "配方上传",
+          "index": 145,
+          "i18n_key": "mu_recipeUpload"
+        },
+        {
+          "menu_id": "3a097eaa-77d7-3127-e171-21f453d3d8fe",
+          "url": "RecipeApprove",
+          "view_url": "recipeManagement/recipeApprove",
+          "icon": "fa fa-bank",
+          "name": "程序审核",
+          "index": 146,
+          "i18n_key": "mu_recipeapprove"
+        },
+        {
+          "menu_id": "3a097eaa-b7bc-c247-50d5-f238bbcda915",
+          "url": "RecipeApprovePre",
+          "view_url": "recipeManagement/recipeApprovePre",
+          "icon": "fa fa-align-justify",
+          "name": "程序审核-前道",
+          "index": 147,
+          "i18n_key": "mu_recipeapprovePre"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097ea7-f55d-6ee9-a6d1-52494302fb88",
+      "icon": "fa fa-align-justify",
+      "name": "配方履历",
+      "index": 8,
+      "i18n_key": "mu_rmsmanagement",
+      "subs": [
+        {
+          "menu_id": "3a097eab-2ecb-38d2-524c-26d4e27e08a0",
+          "url": "abnormalRecord",
+          "view_url": "rms/abnormalRecord",
+          "icon": "fa fa-align-justify",
+          "name": "卡控拦截记录",
+          "index": 148,
+          "i18n_key": "mu_abnormalrecord"
+        },
+        {
+          "menu_id": "3a097eab-6dda-99a3-5cc2-4b74d574ccc2",
+          "url": "paramCheckHistory",
+          "view_url": "rms/paramCheckHistory",
+          "icon": "fa fa-align-justify",
+          "name": "参数校验履历",
+          "index": 150,
+          "i18n_key": "mu_paramcheckhistory"
+        },
+        {
+          "menu_id": "3a097eab-ae49-bcdd-4fad-1388679f1f5e",
+          "url": "recipeUploadHistory",
+          "view_url": "rms/recipeUploadHistory",
+          "icon": "fa fa-align-justify",
+          "name": "配方上传履历",
+          "index": 151,
+          "i18n_key": "mu_recipeuploadhistory"
+        },
+        {
+          "menu_id": "3a097eab-dedf-52d0-7632-bec11b8a7b90",
+          "url": "recipeDownloadHistory",
+          "view_url": "rms/recipeDownloadHistory",
+          "icon": "fa fa-align-justify",
+          "name": "配方下载履历",
+          "index": 153,
+          "i18n_key": "mu_recipedownloadHistory"
+        },
+        {
+          "menu_id": "3a097eac-1c5a-e831-11e2-518c04ceb642",
+          "url": "recipeSettingHistory",
+          "view_url": "rms/recipeSettingHistory",
+          "icon": "fa fa-align-justify",
+          "name": "配方设置履历",
+          "index": 155,
+          "i18n_key": "mu_recipesettinghistory"
+        },
+        {
+          "menu_id": "3a097eac-54f0-0e0a-be18-9a437bc1c6c9",
+          "url": "recipeManagementHistory",
+          "view_url": "rms/recipeManagementHistory",
+          "icon": "fa fa-align-justify",
+          "name": "参数管理履历",
+          "index": 157,
+          "i18n_key": "mu_recipeManagementHistory"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097ea8-2cb6-f4eb-0ea5-437d591c81ad",
+      "icon": "fa fa-american-sign-language-interpreting",
+      "name": "配方管理",
+      "index": 9,
+      "i18n_key": "mu_recipe_view",
+      "subs": [
+        {
+          "menu_id": "3a097eac-cfd2-39f9-9f96-64a355cbcd9d",
+          "url": "recipeView",
+          "view_url": "recipeManagement/RecipeView",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "配方查询",
+          "index": 158,
+          "i18n_key": "mu_recipe_view"
+        },
+        {
+          "menu_id": "3a097ead-341e-283c-3d8d-7ffffdc2358c",
+          "url": "chamberManagement",
+          "view_url": "rms/chamberManagement",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "Chamber管理",
+          "index": 159,
+          "i18n_key": "mu_chamberManagement"
+        },
+        {
+          "menu_id": "3a097ead-818e-fd71-e3a0-5a4aa08cdbfd",
+          "url": "auLogin",
+          "view_url": "rms/auLogin",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "AU Login",
+          "index": 160,
+          "i18n_key": "mu_auLogin"
+        },
+        {
+          "menu_id": "3a097ead-c139-efc6-8a08-841458131483",
+          "url": "chamberRecipeManagement",
+          "view_url": "rms/chamberRecipeManagement",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "配方优先级管理",
+          "index": 161,
+          "i18n_key": "mu_chamberRecipeManagement"
+        },
+        {
+          "menu_id": "3a097ead-fa65-8203-1016-bd8ba36ba5e3",
+          "url": "warmUpRule",
+          "view_url": "rms/warmUpRule",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "规则设置",
+          "index": 163,
+          "i18n_key": "mu_warmUpRule"
+        },
+        {
+          "menu_id": "3a097eae-1e90-3ad6-afeb-0d9595bd050e",
+          "url": "warmUpRuleManagement",
+          "view_url": "rms/warmUpRuleManagement",
+          "icon": "fa fa-american-sign-language-interpreting",
+          "name": "规则管理",
+          "index": 164,
+          "i18n_key": "mu_warmUpRuleManagement"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097eb6-3f3c-41c6-1b1f-c439dea35993",
+      "icon": "el-icon-s-tools",
+      "name": "系统管理",
+      "index": 11,
+      "i18n_key": "mu_system_mgmt",
+      "subs": [
+        {
+          "menu_id": "3a097eb6-8241-1961-9d6f-a61bbf85cb44",
+          "url": "enumParaConfig",
+          "view_url": "systemManagement/enumParaConfig",
+          "icon": "fa fa-align-justify",
+          "name": "枚举配置",
+          "index": 173,
+          "i18n_key": "enumParaConfig"
+        },
+        {
+          "menu_id": "3a097eb7-e431-0045-e007-737e88afb0d1",
+          "url": "group_mgmt",
+          "view_url": "systemManagement/groupPermissionManagement",
+          "icon": "fa fa-address-book-o",
+          "name": "用户组管理",
+          "index": 174,
+          "i18n_key": "mu_group_mgmt"
+        },
+        {
+          "menu_id": "3a097eba-df49-530c-cb44-d9cc06910123",
+          "url": "approverManager",
+          "view_url": "systemManagement/recipeApproval",
+          "icon": "fa fa-users",
+          "name": "审批人员管理",
+          "index": 175,
+          "i18n_key": "mu_approverManager"
+        },
+        {
+          "menu_id": "3a097ebb-c542-0808-ed1a-5c9c2b528c5b",
+          "url": "switch",
+          "view_url": "systemManagement/switchManager",
+          "icon": "fa fa-toggle-on",
+          "name": "开关管理",
+          "index": 176,
+          "i18n_key": "switch_manager"
+        },
+        {
+          "menu_id": "3a097ebc-9670-c6ee-83d0-35320d176c0f",
+          "url": "userEqpConfig",
+          "view_url": "systemManagement/userEqpConfig",
+          "icon": "fa fa-address-book",
+          "name": "人员分配",
+          "index": 177,
+          "i18n_key": "user_eqp_config"
+        },
+        {
+          "menu_id": "3a097ebd-6119-a163-0458-96dded86cbca",
+          "url": "ftpConfig",
+          "view_url": "systemManagement/ftpManager",
+          "icon": "fa fa-paper-plane-o",
+          "name": "FTP配置",
+          "index": 178,
+          "i18n_key": "MDM_FTP_CONFIG_Menu"
+        },
+        {
+          "menu_id": "3a097ebe-05b2-9f6b-0262-b5b0c882e23c",
+          "url": "eqpFtpConfig",
+          "view_url": "systemManagement/eqpFtpManager",
+          "icon": "fa fa-paper-plane",
+          "name": "设备FTP设置",
+          "index": 179,
+          "i18n_key": "eqp_ftp_set"
+        },
+        {
+          "menu_id": "3a097ec0-5823-e5c5-bdd7-2647c8b0ee46",
+          "url": "i18n_mgmt",
+          "view_url": "systemManagement/i18nManagement",
+          "icon": "fa fa-text-width",
+          "name": "多语言管理",
+          "index": 180,
+          "i18n_key": "mu_i18n_mgmt"
+        },
+        {
+          "menu_id": "3a097ec1-7fcb-3491-81d4-ed863d241530",
+          "url": "log_mgmt",
+          "view_url": "systemManagement/logManagement",
+          "icon": "fa fa-calendar-check-o",
+          "name": "日志管理",
+          "index": 181,
+          "i18n_key": "mu_log_mgmt"
+        }
+      ]
+    },
+    {
+      "menu_id": "3a097ed5-5ef4-6265-7685-b63213f2d6be",
+      "icon": "fa fa-th-large",
+      "name": "PPC管理",
+      "index": 182,
+      "i18n_key": "mu_ppc",
+      "subs": [
+        {
+          "menu_id": "3a097ed5-822a-7b4c-f2cb-22c89ba2742f",
+          "url": "wbSwitch",
+          "view_url": "ppc/wbSwitch",
+          "icon": "fa fa-cog",
+          "name": "建模PPC配置",
+          "index": 183,
+          "i18n_key": "mu_wb_switch"
+        },
+        {
+          "menu_id": "3a097ed6-92ba-c8a1-c454-412397e9068f",
+          "url": "recipeModifiedHistory",
+          "view_url": "rms/recipeModifiedHistory",
+          "icon": "fa fa-file-text",
+          "name": "建模参数比对履历",
+          "index": 184,
+          "i18n_key": "mu_recipeModifiedHistory"
+        },
+        {
+          "menu_id": "3a097ed7-fddf-50fe-2612-2e1b0c888237",
+          "url": "wbRecipeUpload",
+          "view_url": "ppc/wbRecipeUpload",
+          "icon": "fa fa-cloud-upload",
+          "name": "WB配方上传",
+          "index": 185,
+          "i18n_key": "mu_ppc_recipe_upload"
+        }
+      ]
+    }
+  ],
+  "router": [
+    {
+      "id": "3a0970cf-e919-96f5-b98f-eb819ea5514a",
+      "path": "stripSummary",
+      "view": "stripMapManagement/stripMapSummary",
+      "i18n": "mu_stripSummary"
+    },
+    {
+      "id": "3a0970cf-7d98-7a1e-fa76-2b06f337c7ba",
+      "path": "StripGenerate",
+      "view": "stripMapManagement/stripMapGenerate",
+      "i18n": "mu_stripgenerate"
+    },
+    {
+      "id": "3a0970d0-2ff4-93d7-e081-1e704ea84c64",
+      "path": "TraceList",
+      "view": "stripMapManagement/stripMapTraceList",
+      "i18n": "mu_TraceList"
+    },
+    {
+      "id": "3a0970d2-b946-5c9c-4daa-74ab0f34e933",
+      "path": "StripDieId",
+      "view": "stripMapManagement/stripMapDieIdSearch",
+      "i18n": "mu_stripdieid"
+    },
+    {
+      "id": "3a0970d2-4d45-742f-af65-7360d095af49",
+      "path": "WMMWaferMapHistory",
+      "view": "waferMapManagement/WMMWaferMapHistory",
+      "i18n": "mu_waferHis"
+    },
+    {
+      "id": "3a0970cf-378b-b7d7-5312-d0d86259ddea",
+      "path": "stripMapEdit",
+      "view": "stripMapManagement/stripMapEdit",
+      "i18n": "mu_stripMapEdit"
+    },
+    {
+      "id": "3a0970ce-f4e1-62ca-1caf-36079a84d394",
+      "path": "stripMappingMergeStripFile",
+      "view": "stripMapManagement/stripMappingMergeStripFile",
+      "i18n": "tb_stripMap_origin_binding"
+    },
+    {
+      "id": "3a0970c6-76c2-cf14-b626-a48351b8b664",
+      "path": "waferMapView",
+      "view": "waferMapManagement/WMMWaferMapView",
+      "i18n": "mu_wafer_map_view"
+    },
+    {
+      "id": "3a0970d1-c3ea-a801-c444-a4a3d3120a05",
+      "path": "stripMapDelete",
+      "view": "stripMapManagement/stripMapDelete",
+      "i18n": "mu_stripdelete"
+    },
+    {
+      "id": "3a0970d2-24a9-5772-34f4-ed28adfae21d",
+      "path": "StripEditByLot",
+      "view": "stripMapManagement/stripMapEditByLot",
+      "i18n": "mu_stripeditbylot"
+    },
+    {
+      "id": "3a0970d2-51a9-7edc-bc93-e23b4cc0546b",
+      "path": "StripUploadFail",
+      "view": "stripMapManagement/stripMapUploadFailHist",
+      "i18n": "mu_stripuploadfail"
+    },
+    {
+      "id": "3a0970d3-35ad-588b-7d84-fa974b99c8d1",
+      "path": "StripDieTrace",
+      "view": "stripMapManagement/stripMapDieTrace",
+      "i18n": "mu_stripdietrace"
+    },
+    {
+      "id": "3a0970cf-b80c-def8-ec7f-43d57850a39b",
+      "path": "StripHist",
+      "view": "stripMapManagement/stripMapModifyRecords",
+      "i18n": "mu_striphist"
+    },
+    {
+      "id": "3a0970cf-31d4-6afc-fedc-19ad411eaa1a",
+      "path": "WMMLotLinkWithWafer",
+      "view": "waferMapManagement/WMMLotLinkWithWafer",
+      "i18n": "mu_lotLinkWithWafer"
+    },
+    {
+      "id": "3a0970d3-442f-63ea-a9d8-7376f92b4c36",
+      "path": "ColorSet",
+      "view": "waferMapManagement/ColorSet",
+      "i18n": "color_wafer"
+    },
+    {
+      "id": "3a0970d3-e5a3-2a68-0556-7171cef86998",
+      "path": "WaferMapSearch",
+      "view": "waferMapManagement/WaferMapSearch",
+      "i18n": "Search_wafer"
+    },
+    {
+      "id": "3a0970d6-06d2-7256-2b13-690e9f964855",
+      "path": "WaferMapEdit",
+      "view": "waferMapManagement/WaferMapEdit",
+      "i18n": "edit_wafer"
+    },
+    {
+      "id": "3a0970d6-eccf-d270-e249-b475993fa0d2",
+      "path": "WaferMapRotate",
+      "view": "waferMapManagement/WaferMapRotate",
+      "i18n": "rotate_wafer"
+    },
+    {
+      "id": "3a0970d7-c3c7-770f-1f60-0fa6d39fbcc1",
+      "path": "waferMapMerge",
+      "view": "waferMapManagement/waferMapMerge",
+      "i18n": "merge_wafer"
+    },
+    {
+      "id": "3a0970d9-620c-8dd7-43a4-a2eb864754dc",
+      "path": "WMMEwiView",
+      "view": "waferMapManagement/WMMEwiView",
+      "i18n": "WMMEwiView_Menu"
+    },
+    {
+      "id": "3a0970cc-91fa-02b0-608b-99dfc50aed19",
+      "path": "stripControlLotModify",
+      "view": "stripMapManagement/stripControlLotModify",
+      "i18n": "tb_control_modify"
+    },
+    {
+      "id": "3a0970c6-de1f-a79e-2c25-6e5b8b8f56f5",
+      "path": "stripMappingMergeOriginFile",
+      "view": "stripMapManagement/stripMappingMergeOriginFile",
+      "i18n": "stripMapping_MergeOriginFile"
+    },
+    {
+      "id": "3a0970d3-6f0b-c3ba-28c4-3ccc6b899894",
+      "path": "StripOriginal",
+      "view": "stripMapManagement/stripMapOriginal",
+      "i18n": "mu_striporiginal"
+    },
+    {
+      "id": "3a097e8a-5907-61e8-517b-cee508f8e3fb",
+      "path": "eqpUpGradeList",
+      "view": "eqp/eqpUpGradeList",
+      "i18n": "eqp_upgrade_list"
+    },
+    {
+      "id": "3a097e94-5378-8910-9a17-0143bf81de6c",
+      "path": "eqpInfo",
+      "view": "eqp/eqpInfo",
+      "i18n": "mu_eqpinfo"
+    },
+    {
+      "id": "3a097e94-956e-2313-211b-2fd64bd1dcb3",
+      "path": "eqpParam",
+      "view": "eqp/eqpParam",
+      "i18n": "mu_param_mgmt"
+    },
+    {
+      "id": "3a097e95-7b03-2b85-f62f-8b2d663db1e8",
+      "path": "ovenParam",
+      "view": "eqp/ovenParam",
+      "i18n": "mu_ovenparam"
+    },
+    {
+      "id": "3a0970d2-84b7-2891-81e8-779865feaeb8",
+      "path": "StripLotMerge",
+      "view": "stripMapManagement/stripMapLotMerget",
+      "i18n": "mu_striplotmerge"
+    },
+    {
+      "id": "3a0970d3-0b41-9e5f-11b1-c1452cd2ab62",
+      "path": "stripMappingGenerateSetupMap",
+      "view": "stripMapManagement/stripMappingGenerateSetupMap",
+      "i18n": "tb_stripMappingGenerateSetupMap"
+    },
+    {
+      "id": "3a097e95-9d2f-a6c5-aa0c-0acb4a92779f",
+      "path": "alarmReport",
+      "view": "eqp/alarmReport",
+      "i18n": "mu_alarmreport"
+    },
+    {
+      "id": "3a097e94-75e5-b223-0733-68e8d4ce387c",
+      "path": "eqpModel",
+      "view": "eqp/eqpModel",
+      "i18n": "mu_eqpmodel"
+    },
+    {
+      "id": "3a097e94-bb44-c80f-f834-64bcc82d1197",
+      "path": "paramGroup",
+      "view": "eqp/paramGroup",
+      "i18n": "mu_paramgroup"
+    },
+    {
+      "id": "3a097e95-1202-3c3a-adb5-5ae5a9d0245c",
+      "path": "alarmScale",
+      "view": "eqp/alarmScale",
+      "i18n": "mu_alarmscale"
+    },
+    {
+      "id": "3a097e95-56bd-bb3a-7912-75a11b32ef7d",
+      "path": "alarmProps",
+      "view": "eqp/alarmProps",
+      "i18n": "mu_alarmprops"
+    },
+    {
+      "id": "167b0770-866a-444b-96cf-3335dc9388e1",
+      "path": "eqpListenView",
+      "view": "eqp/eqpListenView",
+      "i18n": "mu_home"
+    },
+    {
+      "id": "3a097e95-baeb-aecc-4141-fe2fb381addd",
+      "path": "eqpStateHist",
+      "view": "eqp/eqpStateReport",
+      "i18n": "mu_eqpstatehist"
+    },
+    {
+      "id": "3a097e96-0d1e-e4da-6d35-bc7b6882c4c9",
+      "path": "facid",
+      "view": "eqp/facid",
+      "i18n": "mu_facid"
+    },
+    {
+      "id": "3a097e97-afaa-b87f-78f5-03d0ff16a411",
+      "path": "eqptype",
+      "view": "eqp/eqptype",
+      "i18n": "mu_eqptype"
+    },
+    {
+      "id": "3a097e97-d957-27ce-99e7-d01f69873e8e",
+      "path": "eqpStationInfo",
+      "view": "eqp/eqpStationInfo",
+      "i18n": "mu_eqpStationInfo"
+    },
+    {
+      "id": "3a097e98-4156-efad-44b8-90db6408c416",
+      "path": "paramScaleFenCe",
+      "view": "eqp/paramScaleFenCe",
+      "i18n": "mu_paramscale_hodao"
+    },
+    {
+      "id": "3a0970d4-032c-ae7b-7338-ca4db1669362",
+      "path": "smtDieTrace",
+      "view": "stripMapManagement/stripXMLDieTrace",
+      "i18n": "mu_smtDieTrace"
+    },
+    {
+      "id": "3a0970cc-e61f-87d9-d2a6-962c3d9bbf0a",
+      "path": "StripMappingEditorOriginMap",
+      "view": "stripMapManagement/stripMappingEditorOriginMap",
+      "i18n": "tb_StripMap_Origin_modification"
+    },
+    {
+      "id": "3a097e95-e4b5-183e-fdd3-c483958650c5",
+      "path": "eqpParamManage",
+      "view": "eqp/eqpParamManage",
+      "i18n": "mu_eqp_param_manage"
+    },
+    {
+      "id": "3a097e98-06a4-7120-289a-e2e13f2deba8",
+      "path": "paramScale",
+      "view": "eqp/paramScale",
+      "i18n": "mu_paramscale"
+    },
+    {
+      "id": "3a097ea6-a880-6e34-5bc9-c847a85319d9",
+      "path": "EptEqpOeeReport",
+      "view": "ept/EptEqpOeeReport",
+      "i18n": "mu_epteqpoeereport"
+    },
+    {
+      "id": "3a097ead-c29b-ed1c-0a0b-15efa771a541",
+      "path": "EptRecipeParaCheckReport",
+      "view": "ept/EptRecipeParaCheckReport",
+      "i18n": "mu_eptrecipeparacheckreport"
+    },
+    {
+      "id": "3a097eaf-7b82-f15e-dd96-ce4218537fab",
+      "path": "EptCheckFailReport",
+      "view": "ept/EptCheckFailReport",
+      "i18n": "mu_eptcheckfailreport"
+    },
+    {
+      "id": "3a097ea7-dbff-7430-81d7-1a5b07122470",
+      "path": "EptEqpOeeChart",
+      "view": "ept/EptEqpOeeChart",
+      "i18n": "mu_epteqpoeechart"
+    },
+    {
+      "id": "3a097eac-1441-5874-00d2-bfc213dd919c",
+      "path": "lockHistory",
+      "view": "lock/lockHistory",
+      "i18n": "mu_lockhistory"
+    },
+    {
+      "id": "3a097ea5-8052-800a-ad14-86935d4dbebc",
+      "path": "EptEqpAlarmReport",
+      "view": "ept/EptEqpAlarmReport",
+      "i18n": "mu_epteqpalarmreport"
+    },
+    {
+      "id": "3a097eac-54f0-0e0a-be18-9a437bc1c6c9",
+      "path": "recipeManagementHistory",
+      "view": "rms/recipeManagementHistory",
+      "i18n": "mu_recipeManagementHistory"
+    },
+    {
+      "id": "3a097ead-c139-efc6-8a08-841458131483",
+      "path": "chamberRecipeManagement",
+      "view": "rms/chamberRecipeManagement",
+      "i18n": "mu_chamberRecipeManagement"
+    },
+    {
+      "id": "3a097eb3-2a21-3c81-11a2-eee9f8c8f569",
+      "path": "EptOutPutReport",
+      "view": "ept/EptOutPutReport",
+      "i18n": "mu_eptoutputreport"
+    },
+    {
+      "id": "3a097ea4-7327-4c96-a5ae-e430e7c58c33",
+      "path": "EptAlarmReport",
+      "view": "ept/EptAlarmReport",
+      "i18n": "mu_eptalarmreport"
+    },
+    {
+      "id": "3a097eac-3741-ab43-2643-d8a0e62720b2",
+      "path": "AlarmRepeatLockConfig",
+      "view": "lock/AlarmRepeatLockConfig",
+      "i18n": "mu_lockrepeatalarm"
+    },
+    {
+      "id": "3a097ea9-f258-e351-72ea-3f3fbaac3648",
+      "path": "recipeDownload",
+      "view": "recipeManagement/recipeDownload",
+      "i18n": "mu_recipedownload"
+    },
+    {
+      "id": "3a097eb2-5ae5-2b3b-5e56-9d0e4ed72538",
+      "path": "EptGreenRate",
+      "view": "ept/EptGreenRate",
+      "i18n": "mu_eptgreenrate"
+    },
+    {
+      "id": "3a097eae-6a16-f9d0-56e2-541f3cfadfec",
+      "path": "commandCenter",
+      "view": "board/commandCenter",
+      "i18n": "mu_board"
+    },
+    {
+      "id": "3a097ead-341e-283c-3d8d-7ffffdc2358c",
+      "path": "chamberManagement",
+      "view": "rms/chamberManagement",
+      "i18n": "mu_chamberManagement"
+    },
+    {
+      "id": "3a097eab-2ecb-38d2-524c-26d4e27e08a0",
+      "path": "abnormalRecord",
+      "view": "rms/abnormalRecord",
+      "i18n": "mu_abnormalrecord"
+    },
+    {
+      "id": "3a097eab-d9f3-42e8-2e69-d613c4b576cd",
+      "path": "lockRelease",
+      "view": "lock/lockRelease",
+      "i18n": "mu_lockrelease"
+    },
+    {
+      "id": "3a097eb6-8241-1961-9d6f-a61bbf85cb44",
+      "path": "enumParaConfig",
+      "view": "systemManagement/enumParaConfig",
+      "i18n": "enumParaConfig"
+    },
+    {
+      "id": "3a097ead-818e-fd71-e3a0-5a4aa08cdbfd",
+      "path": "auLogin",
+      "view": "rms/auLogin",
+      "i18n": "mu_auLogin"
+    },
+    {
+      "id": "3a097ead-fa65-8203-1016-bd8ba36ba5e3",
+      "path": "warmUpRule",
+      "view": "rms/warmUpRule",
+      "i18n": "mu_warmUpRule"
+    },
+    {
+      "id": "3a097eab-ae49-bcdd-4fad-1388679f1f5e",
+      "path": "recipeUploadHistory",
+      "view": "rms/recipeUploadHistory",
+      "i18n": "mu_recipeuploadhistory"
+    },
+    {
+      "id": "3a097eac-cfd2-39f9-9f96-64a355cbcd9d",
+      "path": "recipeView",
+      "view": "recipeManagement/RecipeView",
+      "i18n": "mu_recipe_view"
+    },
+    {
+      "id": "3a097eaa-54ad-a673-6bd4-4af705d5b597",
+      "path": "recipeUpload",
+      "view": "recipeManagement/recipeUpload",
+      "i18n": "mu_recipeUpload"
+    },
+    {
+      "id": "3a097eaa-77d7-3127-e171-21f453d3d8fe",
+      "path": "RecipeApprove",
+      "view": "recipeManagement/recipeApprove",
+      "i18n": "mu_recipeapprove"
+    },
+    {
+      "id": "3a097eb1-26e9-c0ed-e217-e1518ee4f74a",
+      "path": "EptLockStatus",
+      "view": "ept/EptLockStatus",
+      "i18n": "mu_eptlockstatus"
+    },
+    {
+      "id": "3a097eae-8dd1-e8e4-efb8-67138ef67507",
+      "path": "commandCenter_Eng",
+      "view": "board/commandCenter_Eng",
+      "i18n": "Board"
+    },
+    {
+      "id": "3a097eac-1c5a-e831-11e2-518c04ceb642",
+      "path": "recipeSettingHistory",
+      "view": "rms/recipeSettingHistory",
+      "i18n": "mu_recipesettinghistory"
+    },
+    {
+      "id": "3a097ea2-d994-4e56-5560-f142f9a003d5",
+      "path": "home",
+      "view": "home",
+      "i18n": "mu_recipe_report"
+    },
+    {
+      "id": "3a097ea9-3051-4198-84cd-3dcbb6149f0a",
+      "path": "EptGLRByHourReport",
+      "view": "ept/EptGLRByHourReport",
+      "i18n": "mu_eptglrbyhourreport"
+    },
+    {
+      "id": "3a097ebe-05b2-9f6b-0262-b5b0c882e23c",
+      "path": "eqpFtpConfig",
+      "view": "systemManagement/eqpFtpManager",
+      "i18n": "eqp_ftp_set"
+    },
+    {
+      "id": "3a097eaa-18c6-2f97-cfd9-c2a554ff76da",
+      "path": "recipeDownloadByVer",
+      "view": "recipeManagement/recipeDownloadByVer",
+      "i18n": "mu_recipedownloadbyver"
+    },
+    {
+      "id": "3a097ec1-7fcb-3491-81d4-ed863d241530",
+      "path": "log_mgmt",
+      "view": "systemManagement/logManagement",
+      "i18n": "mu_log_mgmt"
+    },
+    {
+      "id": "3a097eaa-b7bc-c247-50d5-f238bbcda915",
+      "path": "RecipeApprovePre",
+      "view": "recipeManagement/recipeApprovePre",
+      "i18n": "mu_recipeapprovePre"
+    },
+    {
+      "id": "3a097eab-6dda-99a3-5cc2-4b74d574ccc2",
+      "path": "paramCheckHistory",
+      "view": "rms/paramCheckHistory",
+      "i18n": "mu_paramcheckhistory"
+    },
+    {
+      "id": "3a097eab-dedf-52d0-7632-bec11b8a7b90",
+      "path": "recipeDownloadHistory",
+      "view": "rms/recipeDownloadHistory",
+      "i18n": "mu_recipedownloadHistory"
+    },
+    {
+      "id": "3a097eae-1e90-3ad6-afeb-0d9595bd050e",
+      "path": "warmUpRuleManagement",
+      "view": "rms/warmUpRuleManagement",
+      "i18n": "mu_warmUpRuleManagement"
+    },
+    {
+      "id": "3a097ec0-5823-e5c5-bdd7-2647c8b0ee46",
+      "path": "i18n_mgmt",
+      "view": "systemManagement/i18nManagement",
+      "i18n": "mu_i18n_mgmt"
+    },
+    {
+      "id": "3a097ebd-6119-a163-0458-96dded86cbca",
+      "path": "ftpConfig",
+      "view": "systemManagement/ftpManager",
+      "i18n": "MDM_FTP_CONFIG_Menu"
+    },
+    {
+      "id": "3a097ebc-9670-c6ee-83d0-35320d176c0f",
+      "path": "userEqpConfig",
+      "view": "systemManagement/userEqpConfig",
+      "i18n": "user_eqp_config"
+    },
+    {
+      "id": "3a097ed7-fddf-50fe-2612-2e1b0c888237",
+      "path": "wbRecipeUpload",
+      "view": "ppc/wbRecipeUpload",
+      "i18n": "mu_ppc_recipe_upload"
+    },
+    {
+      "id": "3a097ed6-92ba-c8a1-c454-412397e9068f",
+      "path": "recipeModifiedHistory",
+      "view": "rms/recipeModifiedHistory",
+      "i18n": "mu_recipeModifiedHistory"
+    },
+    {
+      "id": "3a097ebb-c542-0808-ed1a-5c9c2b528c5b",
+      "path": "switch",
+      "view": "systemManagement/switchManager",
+      "i18n": "switch_manager"
+    },
+    {
+      "id": "3a097eba-df49-530c-cb44-d9cc06910123",
+      "path": "approverManager",
+      "view": "systemManagement/recipeApproval",
+      "i18n": "mu_approverManager"
+    },
+    {
+      "id": "3a097eae-cb2e-ee0e-63f6-661779056c38",
+      "path": "FabEqp",
+      "view": "board/FabEqp",
+      "i18n": "mu_eapUI"
+    },
+    {
+      "id": "3a097eb7-e431-0045-e007-737e88afb0d1",
+      "path": "group_mgmt",
+      "view": "systemManagement/groupPermissionManagement",
+      "i18n": "mu_group_mgmt"
+    },
+    {
+      "id": "3a097ed5-822a-7b4c-f2cb-22c89ba2742f",
+      "path": "wbSwitch",
+      "view": "ppc/wbSwitch",
+      "i18n": "mu_wb_switch"
+    }
+  ]
+}

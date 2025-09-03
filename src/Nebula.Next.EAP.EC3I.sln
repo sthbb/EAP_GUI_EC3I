@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31919.166
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{5B159231-0DD4-4E47-B33B-180DFEF590DC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "EC3I", "EC3I", "{6B736B60-95D6-4961-8385-5D4A5975C932}"
+	ProjectSection(SolutionItems) = preProject
+		publish\data\EC3I\appsettings.json = publish\data\EC3I\appsettings.json
+	EndProjectSection
+	ProjectSection(FolderGlobals) = preProject
+		D_5_4XinXiang_4Git_4Nebula_1Next_1EAP_1EC3I_4publish_4data_4EC3I_4appsettings_1json__JsonSchema = 
+		D_5_4Nebula_1Next_4Nebula_1Next_1EAP_1EC3I_3TEST_4publish_4data_4EC3I_4appsettings_1json__JsonSchema = 
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Nebula.EAP.EC3I.WebApi", "Nebula.EAP.EC3I.WebApi\Nebula.EAP.EC3I.WebApi.csproj", "{DAD67402-4D17-40EB-AE79-55AC9F3C8D1D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{CE68CC9F-EEE8-4C7F-B3FE-D12E290F72F5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Nebula.Next.Utilities", "Common\Nebula.Next.Utilities\Nebula.Next.Utilities.csproj", "{D003A404-5C52-4652-93C0-F6B213629A4C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TNT.Engine.WebQuery", "Common\TNT.Engine.WebQuery\TNT.Engine.WebQuery.csproj", "{930A4548-D770-4EDF-A76E-8E0123FB5D89}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Nebula.Next.Common", "Common\Nebula.Next.Common\Nebula.Next.Common.csproj", "{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TNT.Engine", "Common\TNT.Engine\TNT.Engine.csproj", "{0280429C-C327-4FC0-9F6F-BA93ED304CA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAD67402-4D17-40EB-AE79-55AC9F3C8D1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAD67402-4D17-40EB-AE79-55AC9F3C8D1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAD67402-4D17-40EB-AE79-55AC9F3C8D1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAD67402-4D17-40EB-AE79-55AC9F3C8D1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D003A404-5C52-4652-93C0-F6B213629A4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D003A404-5C52-4652-93C0-F6B213629A4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D003A404-5C52-4652-93C0-F6B213629A4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D003A404-5C52-4652-93C0-F6B213629A4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{930A4548-D770-4EDF-A76E-8E0123FB5D89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{930A4548-D770-4EDF-A76E-8E0123FB5D89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{930A4548-D770-4EDF-A76E-8E0123FB5D89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{930A4548-D770-4EDF-A76E-8E0123FB5D89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0280429C-C327-4FC0-9F6F-BA93ED304CA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0280429C-C327-4FC0-9F6F-BA93ED304CA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0280429C-C327-4FC0-9F6F-BA93ED304CA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0280429C-C327-4FC0-9F6F-BA93ED304CA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6B736B60-95D6-4961-8385-5D4A5975C932} = {5B159231-0DD4-4E47-B33B-180DFEF590DC}
+		{D003A404-5C52-4652-93C0-F6B213629A4C} = {CE68CC9F-EEE8-4C7F-B3FE-D12E290F72F5}
+		{930A4548-D770-4EDF-A76E-8E0123FB5D89} = {CE68CC9F-EEE8-4C7F-B3FE-D12E290F72F5}
+		{F9E7DB0F-1A86-489B-8B0F-44F8F2C9D384} = {CE68CC9F-EEE8-4C7F-B3FE-D12E290F72F5}
+		{0280429C-C327-4FC0-9F6F-BA93ED304CA4} = {CE68CC9F-EEE8-4C7F-B3FE-D12E290F72F5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1D094DC-E2C6-417F-8ED7-06F8242BA9EA}
+	EndGlobalSection
+EndGlobal

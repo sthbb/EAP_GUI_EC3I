@@ -1,0 +1,20 @@
+/**
+ * Add class to element
+ * @param {HTMLElement} elm
+ * @param {string} cls
+ */
+
+export function addClass(ele, cls) {
+  if (!hasClass(ele, cls)) ele.className += '' + cls
+}
+
+function hasClass(ele, cls) {
+  return ele.className.match(new RegExp('(s|^)' + cls + '(s|$)'))
+}
+
+function removeClass(ele, cls) {
+  if (hasClass(ele, cls)) {
+    var reg = new RegExp('(s|^)' + cls + '(s|$)')
+    ele.className = ele.className.replace(reg, ' ')
+  }
+}

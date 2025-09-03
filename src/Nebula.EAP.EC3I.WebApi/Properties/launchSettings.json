@@ -1,0 +1,37 @@
+{
+  "profiles": {
+    "Nebula.EAP.EC3I.WebApi": {
+      "commandName": "Project",
+      "commandLineArgs": "EC3I",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": "true",
+      "applicationUrl": "http://localhost:5003"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5003/swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5003"
+      },
+      "distributionName": ""
+    },
+    "10.1.12.65": {
+      "commandName": "Project",
+      "commandLineArgs": "EC3I",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": "true",
+      "applicationUrl": "http://localhost:5003"
+    }
+  },
+  "$schema": "http://json.schemastore.org/launchsettings.json"
+}

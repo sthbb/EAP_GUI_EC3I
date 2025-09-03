@@ -1,0 +1,102 @@
+{
+  "xType": "module",
+  "name": "deviceList",
+  "view": {
+    "name": "deviceList",
+    "xType": "page",
+    "children": [
+      {
+        "name": "topTools",
+        "xType": "grid",
+        "children": [
+          {
+            "xType": "row",
+            "children": [
+              {
+                "xType": "el-select",
+                "autoLoad": true,
+                "change": "this.methods.changeFact",
+                "value": {
+                  "bType": "JSExpression",
+                  "value": "this.state."
+                },
+                "options": {
+                  "bType": "JSExpression",
+                  "value": "this.store.factList"
+                }
+              },
+              {
+                "xType": "el-select",
+                "options": {
+                  "bType": "JSExpression",
+                  "value": "this.store.modelIdList"
+                }
+              },
+              {
+                "xType": "el-button",
+                "text": {
+                  "bType": "JSExpression",
+                  "value": "tt('query')"
+                }
+              },
+              {
+                "xType": "el-button",
+                "text": {
+                  "bType": "JSExpression",
+                  "value": "tt('deviceConfig')"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "centerContainer",
+        "xType": "grid",
+        "children": [
+          {
+            "xType": [
+              {
+                "xType": "row",
+                "children": [
+                  {
+                    "xType": "table",
+                    "ref": "eqpTable",
+                    "pagination": false,
+                    "data": {
+                      "type": "JSExpression",
+                      "value": "this.store.eqpList"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "xType": "ref://window"
+      }
+    ]
+  },
+  "methods": {
+    "changeFact": "()=>{ const data = await this.api.eqpList(); this.modelIdList=data; }"
+  },
+  "refs": {
+    "eqpTable": "eqpTable"
+  },
+  "state": {
+    "fact": "",
+    "modelId": ""
+  },
+  "store": {
+    "factList": [],
+    "modelIdList": [],
+    "eqpList": {}
+  },
+  "api": {
+    "factList": "http://192.168.1.207:5001/api/EqpManagement/GetAllEqpStation",
+    "modelIdList": "http://192.168.1.207:5001/api/EqpManagement/GetAllEqpModel?eqpType={{this.state.fact}}",
+    "eqpList": "http://192.168.1.207:5001/api/EqpManagement/GetAllEqpInfo"
+  }
+}

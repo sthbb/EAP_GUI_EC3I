@@ -1,0 +1,395 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Ink</name>
+    </assembly>
+    <members>
+        <member name="T:Ink.InkDie">
+            <summary>
+            <para>用于实例化 Wafer Map 数据以及提供 Ink Die 方法</para>
+            <para>Ink Die 实例化后可直接调用 Ink 方法</para>
+            <para>仅提供有参构造</para>
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.InkData">
+            <summary>
+            数据源
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.BlankDieSet">
+            <summary>
+            空白表示点的 Set
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.GoodDieSet">
+            <summary>
+            Good Die Bin 别的 Set
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.MarkDieSet">
+            <summary>
+            Mark Die Bin 别的 Set
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.FailDieSet">
+            <summary>
+            Fail Die Bin 别的 Set
+            </summary>
+        </member>
+        <member name="P:Ink.InkDie.InkCode">
+            <summary>
+            Ink 后 Bin 别
+            </summary>
+        </member>
+        <member name="M:Ink.InkDie.#ctor(System.String[],System.Collections.Generic.HashSet{System.String},System.Collections.Generic.HashSet{System.String},System.Collections.Generic.HashSet{System.String},System.Collections.Generic.HashSet{System.String},System.String)">
+            <summary>
+            <para>InkDie 有参构造</para>
+            <para>originData : 原始 Wafer Map 数据</para>
+            <para>blankDieSet : 定义为空白的数据</para>
+            <para>goodDieSet : 定义为 Good Die 的数据</para>
+            <para>markDieSet : 定义为 Mark Die 的数据</para>
+            <para>failDieSet : 定义为 Fail Die 的数据</para>
+            <para>inkCode : 定义 Ink Die 时所使用的编码</para>
+            
+            
+            <param name="originData">原始 Wafer Map 数据</param>
+            <param name="blankDieSet">定义为空白的数据</param>
+            <param name="goodDieSet">定义为 Good Die 的数据</param>
+            <param name="markDieSet">定义为 Mark Die 的数据</param>
+            <param name="failDieSet">定义为 Fail Die 的数据</param>
+            <param name="inkCode">定义 Ink Die 时所使用的编码</param>
+            </summary>
+        </member>
+        <member name="M:Ink.InkDie.RoundInk(Ink.Option.Round.RoundOption)">
+             <summary>
+             <para>围点式 Ink Die</para>
+            
+             <param name="roundOption">传入 RoundOption , 用于定义围点式 Ink Die 规则</param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.LineInk(Ink.Option.Line.LineOption)">
+             <summary>
+             <para>直线式 Ink Die</para>
+            
+             <param name="lineOption">传入 LineOption , 用于定义直线式 Ink Die 规则</param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.GridInk(Ink.Option.Grid.GridOption)">
+             <summary>
+             <para>九宫格 Ink Die</para>
+            
+             <param name="gridOption">传入 GridOption , 用于定义九宫格 Ink Die 规则</param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.TargetInk(Ink.Option.Target.TargetOption)">
+             <summary>
+             <para>目标 Bin Ink Die</para>
+            
+             <param name="targetOption">传入 TargetOption , 用于定义目标 Bin Ink Die 规则</param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.ContinuousInk(Ink.Option.Continuous.ContinuousOption)">
+             <summary>
+             <para>连续式 Ink Die</para>
+             <para>对应 [连续失效Bin] 和 [指定失效Bin3]，通过传入不同的 Target Bin Set 进行区分</para>
+            
+             <param name="continuousOption">传入 ContinuousOption , 用于定义去边规则 </param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.ContinuousLineInk(Ink.Option.ContinuousLine.ContinuousLineOption)">
+             <summary>
+             <para>连续直线式 Ink Die</para>
+             <para>对应 [指定失效Bin2]</para>
+            
+             <param name="continuousLineOption">传入 ContinuousLineOption</param>
+             </summary>
+        </member>
+        <member name="M:Ink.InkDie.RemoveEdgeInk(Ink.Option.RemoveEdge.RemoveEdgeOption)">
+             <summary>
+             <para>去边</para>
+            
+             <param name="removeEdgeOption">传入 RemoveEdgeOption , 用于定义去边规则</param>
+             </summary>
+        </member>
+        <member name="T:Ink.Option.ContinuousLine.ContinuousLineOption">
+            <summary>
+            <para>连续直线式 Ink Die 配置类</para>
+            <para>对应 [指定失效Bin2]</para>
+            </summary>
+        </member>
+        <member name="F:Ink.Option.ContinuousLine.ContinuousLineOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.ContinuousLine.ContinuousLineOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.ContinuousLine.ContinuousLineOption.LineCount">
+            <summary>
+            连续目标 Die 个数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.ContinuousLine.ContinuousLineOption.TargetBin">
+            <summary>
+            目标 Bin 别
+            </summary>
+        </member>
+        <member name="F:Ink.Option.ContinuousLine.ContinuousLineOption.RoundCount">
+            <summary>
+            Ink 圈数
+            </summary>
+        </member>
+        <member name="M:Ink.Option.ContinuousLine.ContinuousLineOption.#ctor(System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            <para>row : 行数</para>
+            <para>column : 列数</para>
+            <para>lineCount : 连续目标 Die 个数</para>
+            <para>targetBin : 目标 Ink Bin别</para>
+            <para>roundCount : Ink 圈数</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="lineCount">连续目标 Die 个数</param>
+            <param name="targetBin">目标 Ink Bin别</param>
+            <param name="roundCount">Ink 圈数</param>
+        </member>
+        <member name="T:Ink.Option.Continuous.ContinuousOption">
+            <summary>
+            <para>连续式 Ink Die 配置类</para>
+            <para>对应 [连续失效Bin] 和 [指定失效Bin3]，通过传入不同的 Target Bin Set 进行区分</para>
+            <para>如果传入TargetBin为空，则进入[连续失效Bin],如果不为空,则进入[指定失效Bin]</para>
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Continuous.ContinuousOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Continuous.ContinuousOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Continuous.ContinuousOption.Count">
+            <summary>
+            连续 Die 的数量
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Continuous.ContinuousOption.RoundCount">
+            <summary>
+            Ink 圈数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Continuous.ContinuousOption.TargetBin">
+            <summary>
+            目标 Bin 别，如果为空则直接判断[连续失效Bin]
+            </summary>
+        </member>
+        <member name="M:Ink.Option.Continuous.ContinuousOption.#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Collections.Generic.HashSet{System.String})">
+            <summary>
+            有参构造
+            <para>row       : 行数</para>
+            <para>column    : 列数</para>
+            <para>roundCount : Ink圈数</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="count">连续 Die 的数量</param>
+            <param name="roundCount">Ink圈数</param>
+            <param name="targetBin">目标 Bin 别，如果为空则直接判断[连续失效Bin]</param>
+        </member>
+        <member name="T:Ink.Option.Grid.GridOption">
+            <summary>
+            <para>九宫格 Ink Die 配置类</para>
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Grid.GridOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Grid.GridOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Grid.GridOption.RoundCount">
+            <summary>
+            Ink圈数
+            </summary>
+        </member>
+        <member name="M:Ink.Option.Grid.GridOption.#ctor(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            有参构造
+            <para>row       : 行数</para>
+            <para>column    : 列数</para>
+            <para>roundCount : Ink圈数</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="roundCount">Ink圈数</param>
+        </member>
+        <member name="T:Ink.Option.Line.LineOption">
+            <summary>
+            <para>直线式 Ink Die 配置类</para>
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Line.LineOption.LineCount">
+            <summary>
+            构成直线Die的数量
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Line.LineOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Line.LineOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Line.LineOption.TargetBin">
+            <summary>
+            目标 Bin 
+            </summary>
+        </member>
+        <member name="M:Ink.Option.Line.LineOption.#ctor(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            有参构造
+            <para>row       : 行数</para>
+            <para>column    : 列数</para>
+            <para>lineCount : 构成直线Die的数量</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="targetBin">目标 Ink Bin 别</param>
+            <param name="lineCount">构成直线Die的数量</param>
+        </member>
+        <member name="T:Ink.Option.RemoveEdge.RemoveEdgeOption">
+             <summary>
+             <para>去边配置类</para>
+            
+             </summary>
+        </member>
+        <member name="F:Ink.Option.RemoveEdge.RemoveEdgeOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.RemoveEdge.RemoveEdgeOption.Column">
+            <summary>
+            列
+            </summary>
+        </member>
+        <member name="F:Ink.Option.RemoveEdge.RemoveEdgeOption.RoundCount">
+            <summary>
+            Ink 圈数
+            </summary>
+        </member>
+        <member name="M:Ink.Option.RemoveEdge.RemoveEdgeOption.#ctor(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            <para>row : 行数</para>
+            <para>column : 列数</para>
+            <para>roundCount : Ink 圈数</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="roundCount">Ink 圈数</param>
+        </member>
+        <member name="T:Ink.Option.Round.RoundOption">
+            <summary>
+            <para>围点式 Ink Die 配置类</para>
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Round.RoundOption.RoundRule">
+            <summary>
+            围点判断方式
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Round.RoundOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Round.RoundOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="M:Ink.Option.Round.RoundOption.#ctor(System.Int32,System.Int32,Ink.Option.Round.RoundRule)">
+            <summary>
+            有参构造
+            <para>row    : 行数</para>
+            <para>column : 列数</para>
+            <para>rule   : RoundRule.Cross[十字式]/ RoundRule.Round[围点式]</para>
+            
+            </summary>
+            <param name="row">行数</param>
+            <param name="column">列数</param>
+            <param name="rule">RoundRule.Cross[十字式]/ RoundRule.Round[围点式]</param>
+        </member>
+        <member name="T:Ink.Option.Round.RoundRule">
+            <summary>
+            围点策略枚举: [Cross] / [Round]
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Round.RoundRule.Cross">
+            <summary>
+            十字围点
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Round.RoundRule.Round">
+            <summary>
+            全包围式围点
+            </summary>
+        </member>
+        <member name="T:Ink.Option.Target.TargetOption">
+             <summary>
+             <para>目标 Bin Ink 配置类</para>
+            
+             </summary>
+        </member>
+        <member name="F:Ink.Option.Target.TargetOption.TargetBin">
+            <summary>
+            目标 Bin
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Target.TargetOption.Column">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Target.TargetOption.Row">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="F:Ink.Option.Target.TargetOption.RoundCount">
+            <summary>
+            Ink 圈数
+            </summary>
+        </member>
+        <member name="M:Ink.Option.Target.TargetOption.#ctor(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            <para>row : 行数</para>
+            <para>column : 列数</para>
+            <para>targetBin : 目标 Bin</para>
+            <para>roundCount : Ink 圈数</para>
+            
+            </summary>
+            <param name="row"></param>
+            <param name="column"></param>
+            <param name="targetBin"></param>
+            <param name="roundCount"></param>
+        </member>
+    </members>
+</doc>

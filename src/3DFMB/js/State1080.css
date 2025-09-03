@@ -1,0 +1,3116 @@
+* {
+    margin: 0;
+    padding: 0
+}
+
+li {
+    list-style: none
+}
+
+.ired {
+    display: none !important;
+}
+
+.ired1 {
+    display: none !important;
+}
+
+.Back {
+    background-color: #4fcef593 !important;
+}
+
+img {
+    border: none
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+p,
+blockquote,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+pre,
+fieldset,
+button,
+input,
+textarea,
+th,
+td {
+    margin: 0;
+    padding: 0;
+}
+
+.bsofa1 {
+    animation-name: blink;
+    animation: blink 1s infinite;
+    animation-delay: 0s;
+    animation-direction: alternate;
+    position: absolute;
+}
+
+.Sow {
+    display: inline;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    24% {
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 0;
+    }
+
+    49% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+input,
+button {
+    border: 0 !important;
+    outline: none !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+i {
+    font-style: normal
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+#PlateBox button:first-child {
+    color: #df9e12;
+    text-shadow: 0 0 5px #6e5709, 0 0 15px #755702ce, 0 0 20px #814f02;
+    background-image: url(../img/点击.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #011236;
+    color: #ffffff !important;
+    overflow: hidden;
+    font-family: "Microsoft JhengHei";
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    outline: none;
+    font-weight: bold;
+}
+
+#Box {
+    width: 100%;
+    height: 100%;
+}
+
+/* 标题 */
+#Head {
+    width: 100%;
+    position: relative;
+    z-index: 100;
+}
+
+#Head span {
+    font-family: "Microsoft YaHei";
+    top: 8px;
+    left: 50%;
+    font-size: 41px;
+    font-weight: bolder;
+    transform: translateX(-50%);
+    position: absolute;
+    letter-spacing: 12px;
+    text-shadow: 0 0 5px #0082aa,
+        0 0 10px #011236,
+        0 0 15px #2c91f0,
+        0 0 20px #014979;
+}
+
+#TimeText {
+    position: absolute;
+    left: 40px;
+    top: 55px;
+    font-size: 18px;
+    font-weight: 600;
+    z-index: 3500;
+}
+
+#FullScreen_button {
+    position: absolute;
+    width: 1.8%;
+    right: 40px;
+    top: 55px;
+    background: none;
+    z-index: 3500;
+    border: none;
+    border: 0 !important;
+    outline: none !important;
+}
+
+
+
+/* 标题栏 */
+#PlateBox {
+    width: 60%;
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    z-index: 1000;
+    text-align: center;
+    transform: translateX(-50%);
+
+}
+
+#PlateBox button {
+    width: 164px;
+    height: 40px;
+    font-size: 21px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px #0082aa,
+        /* 0 0 10px #ffffff, */
+        0 0 15px #0834c5,
+        0 0 20px #012c5e;
+    font-weight: bold;
+    color: #95d2ee;
+    background-color: #01123600;
+    background-image: url(/img/未点击.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(4px);
+}
+
+
+.Content {
+    width: 100%;
+    height: 88.8%;
+    display: inline-flex;
+    position: relative;
+    margin-top: 15px;
+}
+
+
+.ContentLeft {
+    width: 20%;
+    height: 100%;
+    background-image: url(../img/img1.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    top: 0;
+    z-index: 1000;
+    left: 8px;
+    backdrop-filter: blur(4px);
+}
+
+.Con_Left {
+    width: 100%;
+    height: 35.2%;
+}
+
+#Con .Con_Left:nth-child(3) {
+    height: 29%;
+}
+
+.titleLeft {
+    width: 100%;
+    height: 46.2px;
+    position: relative;
+}
+
+.titleLeft img {
+    width: 100%;
+}
+
+.ConCentre_Bom .titleLeft p {
+    position: absolute;
+    top: 8px;
+    right: -276px;
+}
+
+.Con1_Bom .titleLeft p {
+    position: absolute;
+    top: 8px;
+    right: -161px
+}
+
+.ConRight2_Box .titleLeft p {
+    position: absolute;
+    top: 8px;
+    right: 31px;
+}
+
+.inputBox p span:first-child {
+    float: left;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 38px;
+}
+
+.Content1_AboutBody {
+    overflow-y: hidden;
+    margin: auto;
+    width: 90%;
+    height: 81%;
+    margin-top: 10px;
+}
+
+.Content1_About_Text {}
+
+.Content1_AboutBody p {
+    margin-top: 9px;
+    line-height: 27px;
+    font-weight: bold;
+}
+
+.Content1_AboutBody p:first-child {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.Content1_AboutBody p span {
+    font-size: 22px;
+    color: #32e5eb;
+    font-weight: bold;
+}
+
+.Content1_AboutBody::-webkit-scrollbar {
+    width: 5px;
+}
+
+.Content1_AboutBody p:nth-child(2) {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.Content1_AboutBody::-webkit-scrollbar-track {
+    background-color: #032264;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.Content1_AboutBody::-webkit-scrollbar-thumb {
+    background-color: #00b5ee;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.ContentCentre {
+    width: 60%;
+    height: 93%;
+    position: absolute;
+    bottom: -0.9%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.ConCentreTop {
+    width: 100%;
+    height: 68%;
+    text-align: center;
+    position: relative;
+}
+
+.ConCentreTop .Overallimg {
+    position: absolute;
+    left: 48%;
+    transform: translateX(-50%);
+    height: 156%;
+    margin-top: -184px;
+}
+
+.ON1 img {
+    width: 18%;
+    position: absolute;
+    top: 0%;
+    left: 5%;
+    z-index: 2200;
+}
+
+.ConCentreTop .Stateimg {
+    width: 23%;
+    position: absolute;
+    bottom: 4%;
+    left: 74%;
+}
+
+.MsgBox {
+    width: 16%;
+    height: 291px;
+    position: absolute;
+    bottom: 4%;
+    left: 2%;
+    z-index: 3000;
+    background-image: url(/img/设备详情框.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    cursor: default;
+    display: none;
+}
+
+.MsgBox_Text::-webkit-scrollbar {
+    width: 5px;
+}
+
+.MsgBox_Text::-webkit-scrollbar-track {
+    background-color: #032264;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.MsgBox_Text::-webkit-scrollbar-thumb {
+    background-color: #00b5ee;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.MsgBox_top {
+    width: 100%;
+    position: relative;
+}
+
+.MsgBox_top a {
+    position: absolute;
+    font-size: 16px;
+    right: 10px;
+    font-weight: bold;
+    top: 7px;
+}
+
+.MsgBox_Text {
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 8px;
+    width: 100%;
+    height: 89%;
+    font-size: 13.5px;
+    overflow: auto;
+}
+
+.MsgBox_Text p {
+    margin-bottom: 0.9px;
+    margin-top: 3.5px;
+    text-align: left;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.MsgBox_Text p span {
+    font-weight: normal;
+    color: #32e5eb;
+}
+
+.ConC1Top span img {
+    margin-top: -2.5%;
+    height: 102%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: none;
+}
+
+.ConCentreTop span img {
+    position: absolute;
+    left: 48%;
+    transform: translateX(-50%);
+    height: 156%;
+    margin-top: -184px;
+    display: none;
+}
+
+.ConCentreBom {
+    height: 31%;
+    width: 95%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-flex;
+    background-image: url(../img/中线加底框.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    backdrop-filter: blur(4px);
+}
+
+.ConCentre_Bom .titleLeft {
+    width: 372px;
+    margin-top: -5px;
+}
+
+.ConCentre_Bom .ContentBox {
+    width: 100%;
+    height: 83%;
+}
+
+.ConCentre_Bom:first-child {
+    width: 60%;
+}
+
+.ConCentre_Bom:nth-child(2) {
+    width: 40%;
+}
+
+.ContentRight {
+    width: 20%;
+    height: 100%;
+    position: absolute;
+    background-image: url(../img/img1.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    top: 0;
+    right: 8px;
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+
+.Con_Right {
+    width: 100%;
+    height: 23.5%;
+}
+
+.Con_Right:nth-child(4) {
+    width: 100%;
+    height: 30%;
+}
+
+#Con .Con_Left:nth-child(2) .ContentBox {
+    width: 100%;
+    height: 85%;
+}
+
+#Con_main3,
+#Con_main4,
+#Con_main5 {
+    width: 380px;
+    height: 183px;
+}
+
+#Con_main7 {
+    width: 434px;
+    height: 231px;
+}
+
+#Con_main1 {
+    width: 380px;
+    height: 291px;
+}
+
+#Con .Con_Left:nth-child(3) .ContentBox {
+    width: 100%;
+    height: 85%;
+}
+
+.main {
+    width: 100%;
+    height: 99%;
+}
+
+#Con .Con_Right .ContentBox {
+    width: 100%;
+    height: 77%;
+}
+
+.Con1Box .Con1_Left {
+    width: 100%;
+    height: 23.5%;
+}
+
+.Con1Box .Con1_Left:nth-child(4) {
+    width: 100%;
+    height: 27%;
+}
+
+.ConC1Top {
+    width: 100%;
+    height: 68%;
+    text-align: center;
+    position: relative;
+}
+
+.ConC1Top .Overallimg {
+    position: absolute;
+    left: 48%;
+    transform: translateX(-50%);
+    height: 156%;
+    margin-top: -184px;
+}
+
+.C1img2 {
+    position: absolute;
+    left: 48%;
+    transform: translateX(-50%);
+    height: 156%;
+    margin-top: -184px;
+}
+
+
+.Con2imgshow {
+    position: absolute;
+    margin-top: -2.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    height: 102%;
+}
+
+.ConC1Top .Stateimg {
+    width: 12%;
+    position: absolute;
+    bottom: 6%;
+    left: 4%;
+    z-index: 2000;
+}
+
+#Con5_1 .ConC1Top .Stateimg {
+    width: 12%;
+    position: absolute;
+    bottom: 6%;
+    left: 84%;
+    z-index: 2000;
+}
+
+.ConC1Bom {
+    height: 31%;
+    width: 95%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-flex;
+    background-image: url(../img/中线加底框.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    backdrop-filter: blur(4px);
+}
+
+.ConC1Bom .titleLeft {
+    width: 378px;
+    margin-top: -5px;
+}
+
+.Con1_Bom .ContentBox {
+    width: 100%;
+    height: 83%;
+}
+
+.Con1_Bom {
+    width: 50%;
+}
+
+.ConLeft2Box:first-child {
+    height: 65%;
+    text-align: left;
+}
+
+.ConLeft2Box:first-child div p {
+    line-height: 40px;
+    letter-spacing: 3px;
+    margin-left: 28px;
+}
+
+.ConLeft2Box:first-child div span:first-child {
+    font-size: 19px;
+    font-weight: bolder;
+}
+
+.ConLeft2Box:first-child div span:nth-child(2) {
+    font-size: 19px;
+    color: #32e5eb;
+    font-weight: bold;
+}
+
+.ConLeft2Box:nth-child(2) {
+    height: 34%;
+}
+
+.ConLeft2Box:nth-child(2) .ContentBox,
+.ConRight2_Box:nth-child(2) .ContentBox {
+    width: 100%;
+    height: 85%;
+}
+
+.ConRight2 {
+    background-image: url(../img/img1.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    z-index: 1000;
+}
+
+.ConCentre2 {
+    width: 48%;
+    height: 95%;
+    position: absolute;
+    bottom: -0.9%;
+    left: 45%;
+    transform: translateX(-50%);
+}
+
+.ConCentre2 .asimg {
+    width: 131%;
+    position: absolute;
+    left: 53%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.ConCentre2 span img {
+    width: 131%;
+    position: absolute;
+    left: 53%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.ConCentre2 a img {
+    width: 5%;
+    position: absolute;
+    top: 25px;
+    left: 50px;
+    z-index: 5000;
+}
+
+.ConRight2 {
+    width: 24%;
+    height: 95%;
+    position: absolute;
+    top: 45px;
+    right: 8px;
+}
+
+.ConRight2 .titleLeft img {
+    width: 127%;
+}
+
+.ConRight2_Box:first-child .ContentBox {
+    width: 100%;
+    height: 92%;
+}
+
+.ConRight2_Box:first-child .ContentBox .tableBox {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    overflow: auto;
+}
+
+.ConRight2_Box:first-child {
+    height: 65%;
+    text-align: left;
+}
+
+.ConRight2_Box:nth-child(2) {
+    height: 34.5%;
+}
+
+.abtn img:nth-child(2) {
+    display: none;
+}
+
+.Con1_Left .ContentBox {
+    width: 100%;
+    height: 77%;
+}
+
+.Con1_Left:nth-child(4) .ContentBox {
+    width: 100%;
+    height: 88%;
+}
+
+#Con1Btn {
+    position: absolute;
+    width: 95px;
+    height: 285px;
+    z-index: 10100;
+    left: 294px;
+    top: 185px;
+    background: none;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(-22.5deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+#Con1Btn2 {
+    position: absolute;
+    width: 70px;
+    height: 520px;
+    z-index: 15000;
+    left: 480px;
+    background: none;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(0deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+#Con2Btn {
+    position: absolute;
+    width: 50px;
+    height: 104px;
+    z-index: 1500;
+    left: 319px;
+    top: 203px;
+    background: #00b6ee00;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(-24deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+
+#Con3Btn {
+    position: absolute;
+    width: 114px;
+    height: 301px;
+    z-index: 1500;
+    left: 357px;
+    top: 199px;
+    background: #33700b00;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(-24deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+
+#Con4Btn {
+    position: absolute;
+    width: 161px;
+    height: 332px;
+    z-index: 1500;
+    left: 459px;
+    top: 141px;
+    background: #095e6100;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(-29deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+#Con5Btn {
+    position: absolute;
+    width: 323px;
+    height: 349px;
+    z-index: 1500;
+    left: 579px;
+    top: 50px;
+    background: #169ec700;
+    color: #00b6ee00;
+    -webkit-transform: rotate(45deg);
+    transform: rotateZ(-32deg);
+    border: 0 !important;
+    outline: none !important;
+}
+
+
+
+.inputBox {
+    width: 80%;
+    margin-left: 25px;
+    display: inline-flex;
+}
+
+.inputBox p {
+    width: 50%;
+}
+
+.lin {
+    width: 75%;
+    height: 31px;
+    box-sizing: border-box;
+    background-color: #023a839d;
+    color: #fff;
+    border: 1.5px solid #4e80c2;
+    text-align: center;
+    margin-top: 5px;
+    border-radius: 40px;
+    font-size: 15px;
+}
+
+.select {
+    width: 55%;
+    height: 35px;
+    box-sizing: border-box;
+    background-color: #053069;
+    color: #fff;
+    border: 1.5px solid #4e80c2;
+}
+
+.tableBox table tr {
+    height: 20px;
+    cursor: default;
+}
+
+.tableBox {
+    width: 99%;
+    height: 100%;
+    text-align: center;
+    overflow: auto;
+}
+
+.tableBox::-webkit-scrollbar {
+    width: 5px;
+}
+
+.tableBox::-webkit-scrollbar-track {
+    background-color: #032264;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.tableBox::-webkit-scrollbar-thumb {
+    background-color: #00b5ee;
+    -webkit-border-radius: 2em;
+    -moz-border-radius: 2em;
+    border-radius: 2em;
+}
+
+.tableBox table {
+    width: 100%;
+}
+
+.tableBox table thead tr {
+    width: 100%;
+    color: #fff !important;
+    background-color: #1b3a61a6 !important;
+}
+
+.ContentBox table tr {
+    height: 40px !important;
+    color: #fff !important;
+}
+
+.ContentBox tbody tr td {
+    font-size: 12px;
+}
+
+.ContentBox table tr span {
+    height: 40px !important;
+    color: #fff !important;
+}
+
+.ContentBox table tr:nth-child(odd) {
+    background-color: #1d395d;
+    color: #fff !important;
+}
+
+.ContentBox table tr:nth-child(even) {
+    color: #fff !important;
+    background-color: #214275;
+}
+
+.names {}
+
+.ConButton {
+    position: absolute;
+    z-index: 2500;
+    -webkit-transform: rotate(45deg);
+    border: 0 !important;
+    outline: none !important;
+    background-color: #009ece00;
+    color: #0c1d2200;
+}
+
+.ConButton img {
+    width: 20px;
+    transform: rotate(368deg);
+    transform-origin: center;
+    object-fit: contain;
+}
+
+.BG01_B {
+    width: 4%;
+    height: 13%;
+    top: 29.5%;
+    left: 12%;
+    transform: rotateZ(-8deg);
+}
+
+.BG02_B {
+    width: 4%;
+    height: 13%;
+    top: 42.5%;
+    left: 13%;
+    transform: rotateZ(-8deg);
+}
+
+.BG03_B {
+    width: 4%;
+    height: 15%;
+    top: 55.5%;
+    left: 13.5%;
+    transform: rotateZ(-8deg);
+}
+
+.BG04_B {
+    width: 4%;
+    height: 16%;
+    top: 70.5%;
+    left: 14.9%;
+    transform: rotateZ(-8deg);
+}
+
+.TP01_B {
+    width: 4%;
+    height: 6.9%;
+    top: 28%;
+    left: 16%;
+    transform: rotateZ(-8deg);
+}
+
+.TP02_B {
+    width: 4.5%;
+    height: 6.9%;
+    top: 35%;
+    left: 16.3%;
+    transform: rotateZ(-8deg);
+}
+
+.WS01_B {
+    width: 4%;
+    height: 7.5%;
+    top: 42%;
+    left: 16.5%;
+    transform: rotateZ(-8deg);
+}
+
+.WS02_B {
+    width: 4.5%;
+    height: 7.5%;
+    top: 49%;
+    left: 16.9%;
+    transform: rotateZ(-8deg);
+}
+
+.WS03_B {
+    width: 4.5%;
+    height: 8%;
+    top: 56.5%;
+    left: 17.8%;
+    transform: rotateZ(-8deg);
+}
+
+.WS04_B {
+    width: 4.5%;
+    height: 8%;
+    top: 64.3%;
+    left: 18.3%;
+    transform: rotateZ(-8deg);
+}
+
+.WS05_B {
+    width: 4.5%;
+    height: 14%;
+    top: 72%;
+    left: 19%;
+    transform: rotateZ(-8deg);
+}
+
+.WS06_B {
+    width: 4%;
+    height: 8%;
+    top: 25%;
+    left: 22.8%;
+    transform: rotateZ(-12deg);
+}
+
+.WS07_B {
+    width: 4%;
+    height: 8%;
+    top: 32%;
+    left: 23.7%;
+    transform: rotateZ(-12deg);
+}
+
+.WS08_B {
+    width: 4%;
+    height: 7%;
+    top: 39.8%;
+    left: 24.5%;
+    transform: rotateZ(-12deg);
+}
+
+.WS09_B {
+    width: 4%;
+    height: 7.5%;
+    top: 46.5%;
+    left: 25.2%;
+    transform: rotateZ(-12deg);
+}
+
+.WS010_B {
+    width: 4%;
+    height: 7.9%;
+    top: 53.5%;
+    left: 26%;
+    transform: rotateZ(-12deg);
+}
+
+.WS011_B {
+    width: 4.2%;
+    height: 8.8%;
+    top: 60.9%;
+    left: 26.7%;
+    transform: rotateZ(-12deg);
+}
+
+.WS012_B {
+    width: 4.2%;
+    height: 13%;
+    top: 68.9%;
+    left: 27.8%;
+    transform: rotateZ(-12deg);
+}
+
+/* 从这开始 */
+.DB01_B {
+    width: 4%;
+    height: 10.2%;
+    top: 26%;
+    left: 27.5%;
+    transform: rotateZ(-10deg);
+}
+
+.DB02_B {
+    width: 4%;
+    height: 8.2%;
+    top: 36.5%;
+    left: 28.5%;
+    transform: rotateZ(-10deg);
+}
+
+.DB03_B {
+    width: 4%;
+    height: 10.8%;
+    top: 45%;
+    left: 29.5%;
+    transform: rotateZ(-10deg);
+}
+
+.DB04_B {
+    width: 4.5%;
+    height: 10.5%;
+    top: 56%;
+    left: 31%;
+    transform: rotateZ(-10deg);
+}
+
+.DB05_B {
+    width: 4.5%;
+    height: 14.5%;
+    top: 66.5%;
+    left: 32.2%;
+    transform: rotateZ(-10deg);
+}
+
+.DB06_B {
+    width: 4%;
+    height: 10.2%;
+    top: 25.5%;
+    left: 34.5%;
+    transform: rotateZ(-10deg);
+}
+
+.DB07_B {
+    width: 4%;
+    height: 8.2%;
+    top: 35.7%;
+    left: 36%;
+    transform: rotateZ(-10deg);
+}
+
+.DB08_B {
+    width: 4.4%;
+    height: 10.2%;
+    top: 44.2%;
+    left: 37%;
+    transform: rotateZ(-10deg);
+}
+
+.DB09_B {
+    width: 4.4%;
+    height: 10.8%;
+    top: 54.2%;
+    left: 38.5%;
+    transform: rotateZ(-10deg);
+}
+
+.DB010_B {
+    width: 4.7%;
+    height: 13%;
+    top: 65.2%;
+    left: 40%;
+    transform: rotateZ(-10deg);
+}
+
+.DB011_B {
+    width: 2.3%;
+    height: 9.5%;
+    top: 25%;
+    left: 38.8%;
+    transform: rotateZ(-12deg);
+}
+
+.DB012_B {
+    width: 2.3%;
+    height: 9.2%;
+    top: 34%;
+    left: 40.2%;
+    transform: rotateZ(-13deg);
+}
+
+.DB013_B {
+    width: 2.3%;
+    height: 10.2%;
+    top: 43%;
+    left: 41.6%;
+    transform: rotateZ(-12deg);
+}
+
+.DB014_B {
+    width: 2.8%;
+    height: 9%;
+    top: 53.2%;
+    left: 43.2%;
+    transform: rotateZ(-11deg);
+}
+
+.DB015_B {
+    width: 2.8%;
+    height: 12%;
+    top: 62.5%;
+    left: 45%;
+    transform: rotateZ(-11deg);
+}
+
+.DB016_B {
+    width: 2.3%;
+    height: 9.2%;
+    top: 24.2%;
+    left: 43.5%;
+    transform: rotateZ(-17deg);
+}
+
+.DB017_B {
+    width: 2.3%;
+    height: 9.3%;
+    top: 33.2%;
+    left: 45.1%;
+    transform: rotateZ(-17deg);
+}
+
+.DB018_B {
+    width: 2.7%;
+    height: 9.9%;
+    top: 42%;
+    left: 46.5%;
+    transform: rotateZ(-17deg);
+}
+
+.DB019_B {
+    width: 2.7%;
+    height: 10%;
+    top: 51%;
+    left: 48.5%;
+    transform: rotateZ(-17deg);
+}
+
+.DB020_B {
+    width: 3%;
+    height: 11%;
+    top: 61%;
+    left: 50.3%;
+    transform: rotateZ(-17deg);
+}
+
+.WB01_B {
+    width: 2.5%;
+    height: 5%;
+    top: 20.8%;
+    left: 45.6%;
+    transform: rotateZ(-11deg);
+}
+
+.WB02_B {
+    width: 3%;
+    height: 5%;
+    top: 25.9%;
+    left: 46%;
+    transform: rotateZ(-11deg);
+}
+
+.WB03_B {
+    width: 2.5%;
+    height: 4.5%;
+    top: 31%;
+    left: 47.2%;
+    transform: rotateZ(-11deg);
+}
+
+.WB04_B {
+    width: 2.5%;
+    height: 5%;
+    top: 35.3%;
+    left: 48.2%;
+    transform: rotateZ(-11deg);
+}
+
+.WB05_B {
+    width: 2.5%;
+    height: 5%;
+    top: 40%;
+    left: 49.2%;
+    transform: rotateZ(-11deg);
+}
+
+.WB06_B {
+    width: 3%;
+    height: 6%;
+    top: 45%;
+    left: 50.2%;
+    transform: rotateZ(-11deg);
+}
+
+.WB07_B {
+    width: 2.8%;
+    height: 6%;
+    top: 50.8%;
+    left: 51.2%;
+    transform: rotateZ(-11deg);
+}
+
+.WB08_B {
+    width: 2.8%;
+    height: 6%;
+    top: 56.5%;
+    left: 52.5%;
+    transform: rotateZ(-11deg);
+}
+
+.WB09_B {
+    width: 3%;
+    height: 11%;
+    top: 62%;
+    left: 53.8%;
+    transform: rotateZ(-11deg);
+}
+
+.WB010_B {
+    width: 2.5%;
+    height: 5%;
+    top: 19.8%;
+    left: 50.6%;
+    transform: rotateZ(-34deg);
+}
+
+.WB010_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB011_B {
+    width: 2.5%;
+    height: 5%;
+    top: 24.6%;
+    left: 51.8%;
+    transform: rotateZ(-34deg);
+}
+
+.WB011_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB012_B {
+    width: 2.8%;
+    height: 5%;
+    top: 29.2%;
+    left: 52.8%;
+    transform: rotateZ(-34deg);
+}
+
+.WB012_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB013_B {
+    width: 2.8%;
+    height: 5%;
+    top: 34%;
+    left: 53.8%;
+    transform: rotateZ(-34deg);
+}
+
+.WB013_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB014_B {
+    width: 3.2%;
+    height: 5%;
+    top: 39%;
+    left: 54.6%;
+    transform: rotateZ(-34deg);
+}
+
+.WB014_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB015_B {
+    width: 3.2%;
+    height: 5.5%;
+    top: 43.5%;
+    left: 55.8%;
+    transform: rotateZ(-34deg);
+}
+
+.WB015_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB016_B {
+    width: 3.5%;
+    height: 5.5%;
+    top: 49%;
+    left: 57%;
+    transform: rotateZ(-34deg);
+}
+
+.WB016_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB017_B {
+    width: 4%;
+    height: 6.5%;
+    top: 54%;
+    left: 58.2%;
+    transform: rotateZ(-27deg);
+}
+
+.WB017_B img {
+    transform: rotateZ(28deg);
+}
+
+.WB018_B {
+    width: 4%;
+    height: 7.5%;
+    top: 61%;
+    left: 59.5%;
+    transform: rotateZ(-27deg);
+}
+
+.WB018_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB019_B {
+    width: 2.5%;
+    height: 4.5%;
+    top: 19.5%;
+    left: 53.6%;
+    transform: rotateZ(-18deg);
+}
+
+.WB019_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB020_B {
+    width: 2.5%;
+    height: 4.5%;
+    top: 24%;
+    left: 54.6%;
+    transform: rotateZ(-18deg);
+}
+
+.WB020_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB021_B {
+    width: 2.5%;
+    height: 5%;
+    top: 28%;
+    left: 55.6%;
+    transform: rotateZ(-18deg);
+}
+
+.WB021_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB022_B {
+    width: 2.5%;
+    height: 4.5%;
+    top: 33%;
+    left: 56.8%;
+    transform: rotateZ(-18deg);
+}
+
+.WB022_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB023_B {
+    width: 2.5%;
+    height: 5%;
+    top: 37%;
+    left: 58%;
+    transform: rotateZ(-18deg);
+}
+
+.WB023_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB024_B {
+    width: 2.5%;
+    height: 5.5%;
+    top: 42%;
+    left: 59%;
+    transform: rotateZ(-18deg);
+}
+
+.WB024_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB025_B {
+    width: 2.5%;
+    height: 6%;
+    top: 47.2%;
+    left: 60.7%;
+    transform: rotateZ(-18deg);
+}
+
+.WB025_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB026_B {
+    width: 2.5%;
+    height: 6%;
+    top: 52.8%;
+    left: 62%;
+    transform: rotateZ(-18deg);
+}
+
+.WB026_B img {
+    transform: rotateZ(18deg);
+}
+
+.WB027_B {
+    width: 3%;
+    height: 11%;
+    top: 58.5%;
+    left: 63%;
+    transform: rotateZ(-9deg);
+}
+
+.WB027_B img {
+    transform: rotateZ(10deg);
+}
+
+.WB028_B {
+    width: 3.3%;
+    height: 5%;
+    top: 17.2%;
+    left: 58.6%;
+    transform: rotateZ(-34deg);
+}
+
+.WB028_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB029_B {
+    width: 2.8%;
+    height: 5%;
+    top: 22%;
+    left: 60%;
+    transform: rotateZ(-34deg);
+}
+
+.WB029_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB030_B {
+    width: 3%;
+    height: 5%;
+    top: 26.8%;
+    left: 61%;
+    transform: rotateZ(-34deg);
+}
+
+.WB030_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB031_B {
+    width: 3.5%;
+    height: 5%;
+    top: 31.5%;
+    left: 62%;
+    transform: rotateZ(-34deg);
+}
+
+.WB031_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB032_B {
+    width: 3.5%;
+    height: 5%;
+    top: 36%;
+    left: 63.5%;
+    transform: rotateZ(-34deg);
+}
+
+.WB032_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB033_B {
+    width: 3.5%;
+    height: 6%;
+    top: 40.5%;
+    left: 64.8%;
+    transform: rotateZ(-34deg);
+}
+
+.WB033_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB034_B {
+    width: 3.5%;
+    height: 5.5%;
+    top: 46%;
+    left: 66.2%;
+    transform: rotateZ(-34deg);
+}
+
+.WB034_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB035_B {
+    width: 3.5%;
+    height: 6%;
+    top: 51.5%;
+    left: 67.5%;
+    transform: rotateZ(-34deg);
+}
+
+.WB035_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB036_B {
+    width: 4.5%;
+    height: 7%;
+    top: 58.2%;
+    left: 68.5%;
+    transform: rotateZ(-40deg);
+}
+
+.WB036_B img {
+    transform: rotateZ(40deg);
+}
+
+.WB037_B {
+    width: 2.5%;
+    height: 5%;
+    top: 16%;
+    left: 61.5%;
+    transform: rotateZ(-32deg);
+}
+
+.WB037_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB038_B {
+    width: 2.5%;
+    height: 5%;
+    top: 21%;
+    left: 62.5%;
+    transform: rotateZ(-32deg);
+}
+
+.WB038_B img {
+    transform: rotateZ(32deg);
+}
+
+.WB039_B {
+    width: 2.5%;
+    height: 5.5%;
+    top: 25.5%;
+    left: 64%;
+    transform: rotateZ(-22deg);
+}
+
+.WB039_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB040_B {
+    width: 2.5%;
+    height: 5%;
+    top: 30%;
+    left: 65.5%;
+    transform: rotateZ(-22deg);
+}
+
+.WB040_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB041_B {
+    width: 2.5%;
+    height: 5.5%;
+    top: 34.2%;
+    left: 67%;
+    transform: rotateZ(-22deg);
+}
+
+.WB041_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB042_B {
+    width: 2.5%;
+    height: 6%;
+    top: 39.2%;
+    left: 68.3%;
+    transform: rotateZ(-22deg);
+}
+
+.WB042_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB043_B {
+    width: 2.5%;
+    height: 5.5%;
+    top: 44.8%;
+    left: 70%;
+    transform: rotateZ(-22deg);
+}
+
+.WB043_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB044_B {
+    width: 2.5%;
+    height: 5.5%;
+    top: 49.8%;
+    left: 71%;
+    transform: rotateZ(-22deg);
+}
+
+.WB044_B img {
+    transform: rotateZ(20deg);
+}
+
+.WB045_B {
+    width: 3%;
+    height: 10%;
+    top: 55%;
+    left: 72.5%;
+    transform: rotateZ(-3deg);
+}
+
+.WB045_B img {
+    transform: rotateZ(5deg);
+}
+
+.WB046_B {
+    width: 4.8%;
+    height: 5.2%;
+    top: 16.5%;
+    left: 66%;
+    transform: rotateZ(-60deg);
+}
+
+.WB046_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB047_B {
+    width: 4.8%;
+    height: 4.5%;
+    top: 21.5%;
+    left: 67.5%;
+    transform: rotateZ(-60deg);
+}
+
+.WB047_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB048_B {
+    width: 4.8%;
+    height: 4%;
+    top: 26%;
+    left: 68.8%;
+    transform: rotateZ(-60deg);
+}
+
+.WB048_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB049_B {
+    width: 4.8%;
+    height: 5%;
+    top: 29%;
+    left: 70.5%;
+    transform: rotateZ(-60deg);
+}
+
+.WB049_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB050_B {
+    width: 4.8%;
+    height: 5%;
+    top: 35%;
+    left: 71.5%;
+    transform: rotateZ(-60deg);
+}
+
+.WB050_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB051_B {
+    width: 4.8%;
+    height: 5%;
+    top: 40%;
+    left: 73%;
+    transform: rotateZ(-60deg);
+}
+
+.WB051_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB052_B {
+    width: 4.3%;
+    height: 5%;
+    top: 44.8%;
+    left: 75%;
+    transform: rotateZ(-60deg);
+}
+
+.WB052_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB053_B {
+    width: 4.3%;
+    height: 5%;
+    top: 50%;
+    left: 76.5%;
+    transform: rotateZ(-60deg);
+}
+
+.WB053_B img {
+    transform: rotateZ(60deg);
+}
+
+.WB054_B {
+    width: 4%;
+    height: 8%;
+    top: 55%;
+    left: 78.5%;
+    transform: rotateZ(-30deg);
+}
+
+.WB054_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB055_B {
+    width: 2.5%;
+    height: 5%;
+    top: 15%;
+    left: 70.5%;
+    transform: rotateZ(-32deg);
+}
+
+.WB055_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB056_B {
+    width: 2.8%;
+    height: 5%;
+    top: 19%;
+    left: 72%;
+    transform: rotateZ(-32deg);
+}
+
+.WB056_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB057_B {
+    width: 2.8%;
+    height: 5%;
+    top: 23.3%;
+    left: 73.5%;
+    transform: rotateZ(-32deg);
+}
+
+.WB057_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB058_B {
+    width: 2.8%;
+    height: 5%;
+    top: 28%;
+    left: 74.8%;
+    transform: rotateZ(-32deg);
+}
+
+.WB058_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB059_B {
+    width: 2.8%;
+    height: 5.5%;
+    top: 32%;
+    left: 76.2%;
+    transform: rotateZ(-32deg);
+}
+
+.WB059_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB060_B {
+    width: 2.8%;
+    height: 5.5%;
+    top: 36.5%;
+    left: 77.8%;
+    transform: rotateZ(-32deg);
+}
+
+.WB060_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB061_B {
+    width: 2.8%;
+    height: 5.5%;
+    top: 42%;
+    left: 79%;
+    transform: rotateZ(-32deg);
+}
+
+.WB061_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB062_B {
+    width: 2.8%;
+    height: 7%;
+    top: 46%;
+    left: 81%;
+    transform: rotateZ(-32deg);
+}
+
+.WB062_B img {
+    transform: rotateZ(30deg);
+}
+
+.WB063_B {
+    width: 3%;
+    height: 10%;
+    top: 52%;
+    left: 82.8%;
+    transform: rotateZ(10deg);
+}
+
+.WB063_B img {
+    transform: rotateZ(-10deg);
+}
+
+.WB064_B {
+    width: 2.5%;
+    height: 10%;
+    top: 11%;
+    left: 76.5%;
+    transform: rotateZ(30deg);
+}
+
+.WB064_B img {
+    transform: rotateZ(-30deg);
+}
+
+.WB065_B {
+    width: 2.2%;
+    height: 10%;
+    top: 16%;
+    left: 78%;
+    transform: rotateZ(30deg);
+}
+
+.WB065_B img {
+    transform: rotateZ(-30deg);
+}
+
+.WB066_B {
+    width: 2.2%;
+    height: 10%;
+    top: 20%;
+    left: 79.6%;
+    transform: rotateZ(30deg);
+}
+
+.WB066_B img {
+    transform: rotateZ(-30deg);
+}
+
+.WB067_B {
+    width: 2.4%;
+    height: 10%;
+    top: 24%;
+    left: 81%;
+    transform: rotateZ(37deg);
+}
+
+.WB067_B img {
+    transform: rotateZ(-35deg);
+}
+
+.WB068_B {
+    width: 2.4%;
+    height: 10%;
+    top: 28.8%;
+    left: 82.5%;
+    transform: rotateZ(37deg);
+}
+
+.WB068_B img {
+    transform: rotateZ(-35deg);
+}
+
+.WB069_B {
+    width: 2.4%;
+    height: 10%;
+    top: 32.8%;
+    left: 84.2%;
+    transform: rotateZ(37deg);
+}
+
+.WB069_B img {
+    transform: rotateZ(-35deg);
+}
+
+.WB070_B {
+    width: 2.7%;
+    height: 10%;
+    top: 38.5%;
+    left: 85.8%;
+    transform: rotateZ(37deg);
+}
+
+.WB070_B img {
+    transform: rotateZ(-35deg);
+}
+
+.WB071_B {
+    width: 2.7%;
+    height: 10%;
+    top: 42.7%;
+    left: 87.8%;
+    transform: rotateZ(38deg);
+}
+
+.WB071_B img {
+    transform: rotateZ(-40deg);
+}
+
+.WB072_B {
+    width: 3.7%;
+    height: 11%;
+    top: 48.7%;
+    left: 89%;
+    transform: rotateZ(37deg);
+}
+
+.WB072_B img {
+    transform: rotateZ(-36deg);
+}
+
+.clState {
+    width: 80%;
+    height: 102%;
+    margin-top: -2.5%;
+    position: absolute;
+    top: 0;
+    z-index: 5000;
+    background-color: #00b6eee0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.clState button {
+    width: 80%;
+    height: 102%;
+    margin-top: -2.5%;
+    position: absolute;
+    z-index: 25000;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 0 !important;
+    outline: none !important;
+    background-color: #00b6ee00;
+    color: #00b6ee00;
+}
+
+.ConC1Top i button {
+    background-color: #00b6ee00;
+}
+
+.BGJi1_Btn {
+    width: 5%;
+    height: 17%;
+    top: 5%;
+    left: 47%;
+    transform: rotateZ(-0deg);
+}
+
+.BGJi2_Btn {
+    width: 5%;
+    height: 17.8%;
+    top: 23.8%;
+    left: 47%;
+    transform: rotateZ(-0deg);
+}
+
+.BGJi3_Btn {
+    width: 5%;
+    height: 19%;
+    top: 45%;
+    left: 47%;
+    transform: rotateZ(-0deg);
+}
+
+.BGJi4_Btn {
+    width: 5%;
+    height: 22%;
+    top: 69%;
+    left: 47%;
+    transform: rotateZ(-0deg);
+}
+
+.TPJi1_Btn {
+    width: 10%;
+    height: 16%;
+    top: 32.5%;
+    left: 45%;
+    transform: rotateZ(-0deg);
+}
+
+.TPJi2_Btn {
+    width: 10%;
+    height: 23%;
+    top: 49%;
+    left: 45%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi1_Btn {
+    width: 6%;
+    height: 12%;
+    top: 24%;
+    left: 42%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi2_Btn {
+    width: 6.5%;
+    height: 13%;
+    top: 36%;
+    left: 41.5%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi3_Btn {
+    width: 6%;
+    height: 13%;
+    top: 49%;
+    left: 41.5%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi4_Btn {
+    width: 6.5%;
+    height: 13%;
+    top: 62%;
+    left: 41%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi5_Btn {
+    width: 7%;
+    height: 15%;
+    top: 75.2%;
+    left: 41%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi6_Btn {
+    width: 5%;
+    height: 12%;
+    top: 2%;
+    left: 52.5%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi7_Btn {
+    width: 5.5%;
+    height: 10%;
+    top: 14.5%;
+    left: 52.5%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi8_Btn {
+    width: 6%;
+    height: 10%;
+    top: 25%;
+    left: 52%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi9_Btn {
+    width: 5.5%;
+    height: 12%;
+    top: 36%;
+    left: 53%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi10_Btn {
+    width: 5.8%;
+    height: 12%;
+    top: 48.5%;
+    left: 53%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi11_Btn {
+    width: 6.5%;
+    height: 13.5%;
+    top: 61.5%;
+    left: 53%;
+    transform: rotateZ(-0deg);
+}
+
+.WSJi12_Btn {
+    width: 6.5%;
+    height: 15%;
+    top: 75.5%;
+    left: 53%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi1_Btn {
+    width: 6%;
+    height: 13%;
+    top: 6%;
+    left: 39.8%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi2_Btn {
+    width: 6%;
+    height: 14%;
+    top: 20%;
+    left: 39.2%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi3_Btn {
+    width: 6%;
+    height: 16%;
+    top: 34.5%;
+    left: 38.8%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi4_Btn {
+    width: 7%;
+    height: 17%;
+    top: 52%;
+    left: 37.8%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi5_Btn {
+    width: 7%;
+    height: 19%;
+    top: 70%;
+    left: 37.4%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi6_Btn {
+    width: 5.3%;
+    height: 14%;
+    top: 6%;
+    left: 49%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi7_Btn {
+    width: 5.5%;
+    height: 14%;
+    top: 21%;
+    left: 49%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi8_Btn {
+    width: 5.5%;
+    height: 15%;
+    top: 35.5%;
+    left: 49%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi9_Btn {
+    width: 6%;
+    height: 17%;
+    top: 52%;
+    left: 49%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi10_Btn {
+    width: 6.5%;
+    height: 18%;
+    top: 70%;
+    left: 49%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi11_Btn {
+    width: 4%;
+    height: 14%;
+    top: 6%;
+    left: 54.4%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi12_Btn {
+    width: 4%;
+    height: 14%;
+    top: 21%;
+    left: 55%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi13_Btn {
+    width: 4%;
+    height: 14.5%;
+    top: 36%;
+    left: 55.4%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi14_Btn {
+    width: 4%;
+    height: 16%;
+    top: 52%;
+    left: 55.8%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi15_Btn {
+    width: 5%;
+    height: 18%;
+    top: 70%;
+    left: 55.8%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi16_Btn {
+    width: 4%;
+    height: 14.5%;
+    top: 7%;
+    left: 61%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi17_Btn {
+    width: 4%;
+    height: 14.5%;
+    top: 21.5%;
+    left: 61.5%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi18_Btn {
+    width: 5%;
+    height: 14.5%;
+    top: 36.5%;
+    left: 61.5%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi19_Btn {
+    width: 5%;
+    height: 16%;
+    top: 52.5%;
+    left: 62.5%;
+    transform: rotateZ(-0deg);
+}
+
+.DBJi20_Btn {
+    width: 5%;
+    height: 18%;
+    top: 71.5%;
+    left: 63.5%;
+    transform: rotateZ(-0deg);
+}
+
+.WBJi1_Btn {
+    width: 5%;
+    height: 9%;
+    top: 4%;
+    left: 21%;
+    transform: rotateZ(17deg);
+}
+
+.WBJi2_Btn {
+    width: 5%;
+    height: 8%;
+    top: 13%;
+    left: 20.5%;
+    transform: rotateZ(17deg);
+}
+
+.WBJi3_Btn {
+    width: 5%;
+    height: 8%;
+    top: 21%;
+    left: 20%;
+    transform: rotateZ(17deg);
+}
+
+.WBJi4_Btn {
+    width: 6%;
+    height: 8%;
+    top: 29%;
+    left: 18.5%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi5_Btn {
+    width: 6%;
+    height: 9%;
+    top: 38%;
+    left: 18%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi6_Btn {
+    width: 6%;
+    height: 9%;
+    top: 47%;
+    left: 17%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi7_Btn {
+    width: 6%;
+    height: 10%;
+    top: 56%;
+    left: 16%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi8_Btn {
+    width: 6.5%;
+    height: 11%;
+    top: 66.5%;
+    left: 15.2%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi9_Btn {
+    width: 6.5%;
+    height: 13%;
+    top: 77.5%;
+    left: 14%;
+    transform: rotateZ(15deg);
+}
+
+.WBJi10_Btn {
+    width: 3%;
+    height: 8%;
+    top: 4%;
+    left: 29.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi11_Btn {
+    width: 3%;
+    height: 8%;
+    top: 12%;
+    left: 29%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi12_Btn {
+    width: 3%;
+    height: 7.5%;
+    top: 20.5%;
+    left: 28.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi13_Btn {
+    width: 4%;
+    height: 8.2%;
+    top: 28.5%;
+    left: 27.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi14_Btn {
+    width: 4%;
+    height: 8.5%;
+    top: 37%;
+    left: 27%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi15_Btn {
+    width: 4%;
+    height: 9%;
+    top: 46%;
+    left: 26.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi16_Btn {
+    width: 4%;
+    height: 10%;
+    top: 56%;
+    left: 25.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi17_Btn {
+    width: 4.5%;
+    height: 10%;
+    top: 66.5%;
+    left: 24.8%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi18_Btn {
+    width: 4.5%;
+    height: 13%;
+    top: 76.5%;
+    left: 24%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi19_Btn {
+    width: 4.5%;
+    height: 8%;
+    top: 5%;
+    left: 32.7%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi20_Btn {
+    width: 4.5%;
+    height: 7%;
+    top: 13%;
+    left: 32.2%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi21_Btn {
+    width: 4.5%;
+    height: 7.5%;
+    top: 20.5%;
+    left: 31.8%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi22_Btn {
+    width: 4.5%;
+    height: 8.2%;
+    top: 28.5%;
+    left: 31.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi23_Btn {
+    width: 4.5%;
+    height: 9.5%;
+    top: 37%;
+    left: 31%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi24_Btn {
+    width: 5%;
+    height: 9.5%;
+    top: 46.5%;
+    left: 30.5%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi25_Btn {
+    width: 5%;
+    height: 10%;
+    top: 56%;
+    left: 30%;
+    transform: rotateZ(8deg);
+}
+
+.WBJi26_Btn {
+    width: 5.5%;
+    height: 11%;
+    top: 66.5%;
+    left: 29.3%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi27_Btn {
+    width: 5.5%;
+    height: 13%;
+    top: 77.5%;
+    left: 28.6%;
+    transform: rotateZ(5deg);
+}
+
+.WBJi28_Btn {
+    width: 3.5%;
+    height: 8%;
+    top: 5%;
+    left: 40.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi29_Btn {
+    width: 4%;
+    height: 7%;
+    top: 13.5%;
+    left: 40%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi30_Btn {
+    width: 4%;
+    height: 8%;
+    top: 20.5%;
+    left: 39.8%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi31_Btn {
+    width: 4%;
+    height: 8%;
+    top: 28.8%;
+    left: 39.8%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi32_Btn {
+    width: 4%;
+    height: 9%;
+    top: 37%;
+    left: 39.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi33_Btn {
+    width: 4%;
+    height: 9%;
+    top: 46.5%;
+    left: 39.2%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi34_Btn {
+    width: 4%;
+    height: 10%;
+    top: 55.7%;
+    left: 39%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi35_Btn {
+    width: 4.5%;
+    height: 11%;
+    top: 66.5%;
+    left: 38.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi36_Btn {
+    width: 4%;
+    height: 13%;
+    top: 77.5%;
+    left: 38.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi37_Btn {
+    width: 4%;
+    height: 8%;
+    top: 4%;
+    left: 44.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi38_Btn {
+    width: 4%;
+    height: 7%;
+    top: 12.5%;
+    left: 44.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi39_Btn {
+    width: 4%;
+    height: 8%;
+    top: 19.8%;
+    left: 44.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi40_Btn {
+    width: 4%;
+    height: 9%;
+    top: 28%;
+    left: 44%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi41_Btn {
+    width: 4%;
+    height: 9%;
+    top: 37%;
+    left: 44%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi42_Btn {
+    width: 4%;
+    height: 10%;
+    top: 46%;
+    left: 43.8%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi43_Btn {
+    width: 4%;
+    height: 10%;
+    top: 55.8%;
+    left: 43.8%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi44_Btn {
+    width: 4.5%;
+    height: 11%;
+    top: 65.8%;
+    left: 43.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi45_Btn {
+    width: 4.5%;
+    height: 13%;
+    top: 76.8%;
+    left: 43.2%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi46_Btn {
+    width: 5%;
+    height: 8%;
+    top: 6%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi47_Btn {
+    width: 5%;
+    height: 7.5%;
+    top: 14.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi48_Btn {
+    width: 5.5%;
+    height: 7.5%;
+    top: 22.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi49_Btn {
+    width: 5.5%;
+    height: 7.5%;
+    top: 30.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi50_Btn {
+    width: 5.5%;
+    height: 8.5%;
+    top: 38.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi51_Btn {
+    width: 6%;
+    height: 9.5%;
+    top: 47.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi52_Btn {
+    width: 6%;
+    height: 11%;
+    top: 57.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi53_Btn {
+    width: 6.5%;
+    height: 10%;
+    top: 68.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi54_Btn {
+    width: 7%;
+    height: 11%;
+    top: 78.5%;
+    left: 51.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi55_Btn {
+    width: 5%;
+    height: 9%;
+    top: 5%;
+    left: 57%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi56_Btn {
+    width: 6%;
+    height: 8%;
+    top: 14.5%;
+    left: 56%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi57_Btn {
+    width: 5%;
+    height: 8%;
+    top: 22.5%;
+    left: 57.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi58_Btn {
+    width: 6%;
+    height: 8%;
+    top: 30.5%;
+    left: 57.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi59_Btn {
+    width: 6%;
+    height: 9%;
+    top: 38.5%;
+    left: 57.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi60_Btn {
+    width: 6%;
+    height: 9%;
+    top: 47.5%;
+    left: 57.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi61_Btn {
+    width: 6%;
+    height: 10%;
+    top: 57.5%;
+    left: 58.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi62_Btn {
+    width: 6%;
+    height: 11%;
+    top: 68%;
+    left: 58.3%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi63_Btn {
+    width: 6%;
+    height: 10%;
+    top: 79.5%;
+    left: 59%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi64_Btn {
+    width: 5%;
+    height: 9%;
+    top: 5%;
+    left: 65%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi65_Btn {
+    width: 5.5%;
+    height: 8%;
+    top: 14.5%;
+    left: 65%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi66_Btn {
+    width: 5.5%;
+    height: 8%;
+    top: 23%;
+    left: 65.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi67_Btn {
+    width: 5.5%;
+    height: 8%;
+    top: 31%;
+    left: 66%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi68_Btn {
+    width: 5.5%;
+    height: 8%;
+    top: 40%;
+    left: 66.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi69_Btn {
+    width: 5.5%;
+    height: 9%;
+    top: 48%;
+    left: 67.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi70_Btn {
+    width: 6.5%;
+    height: 10%;
+    top: 57.5%;
+    left: 67.5%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi71_Btn {
+    width: 6.5%;
+    height: 11%;
+    top: 67.5%;
+    left: 68%;
+    transform: rotateZ(-1deg);
+}
+
+.WBJi72_Btn {
+    width: 6.5%;
+    height: 11%;
+    top: 79%;
+    left: 69%;
+    transform: rotateZ(-1deg);
+}
+
+#Con51_main3,
+#Con51_main7,
+#Con41_main3,
+#Con41_main7,
+#Con31_main3,
+#Con31_main7,
+#Con21_main3,
+#Con21_main7,
+#Con11_main3,
+#Con11_main7,
+#Con_main2,
+#Con_main6 {
+    height: 237px;
+}
+
+.Con1_Left .main {
+    width: 380px;
+    height: 183px;
+}
+
+#Con1 .ConButton img {
+    width: 26px;
+    transform: rotate(360deg);
+}
+
+#Con2 .ConButton img {
+    width: 26px;
+    transform: rotate(360deg);
+}
+
+#Con3 .ConButton img {
+    width: 26px;
+    transform: rotate(360deg);
+}
+
+#Con4 .ConButton img {
+    width: 26px;
+    transform: rotate(360deg);
+}
+
+#Con5_1 i:nth-child(n+1):nth-child(-n+15) img {
+    width: 26px;
+    transform: rotate(346deg);
+}
+
+#Con5_1 i:nth-child(n+16):nth-child(-n+33) img {
+    width: 26px;
+    transform: rotate(354deg);
+}
+
+#Con5_1 i:nth-child(n+34):nth-child(-n+51) img {
+    width: 26px;
+    transform: rotate(360deg);
+}
+
+#Con5_1 i:nth-child(n+52):nth-child(-n+69) img {
+    width: 26px;
+    transform: rotate(361deg);
+}
+
+#Con5_1 i:nth-child(n+70):nth-child(-n+78) img {
+    width: 26px;
+    transform: rotate(361deg);
+}
+
+#Con4_1 .ConC1Top .Stateimg {
+    width: 12%;
+    position: absolute;
+    bottom: 6%;
+    left: 84%;
+    z-index: 2000;
+}
+
+/* #Con5_1 .ConC1Top .Stateimg {
+    width: 12%;
+    position: absolute;
+    bottom: 6%;
+    left: 79%;
+    z-index: 2000;
+} */
+
+#Con3_main1,
+#Con13_main1,
+#Con23_main1,
+#Con33_main1,
+#Con43_main1,
+#Con53_main1 {
+    width: 381px;
+    height: 283px;
+    /* background-color: #0082aa; */
+}
+
+#Con3_main2,
+#Con13_main2,
+#Con23_main2,
+#Con33_main2,
+#Con43_main2,
+#Con53_main2 {
+    width: 458px;
+    height: 270px;
+    /* background-color: #0082aa; */
+}
+
+.ShowCn1Mig {
+    bottom: 55%;
+    left: 79%;
+}
+/* 
+.ConRight2 tbody tr:first-child {
+    background-color: #4fcef593;
+} */
